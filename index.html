@@ -1,0 +1,3022 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>씨에스테크 (CSTech) · 산업용 온도센서</title>
+<meta name="description" content="산업용 온도센서 전문 제조 씨에스테크(CSTech). K·T·B·R·S·N·J·E 타입 열전대와 PT100 측온저항체를 현장 조건에 맞춰 설계·제작합니다. 경기도 화성시 팔탄면 · TEL 031-366-2410">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#111419">
+<link rel="canonical" href="https://cstechsensor.com/">
+<link rel="icon" type="image/png" href="img/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="씨에스테크 (CSTech)">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="씨에스테크 (CSTech) · 산업용 온도센서">
+<meta property="og:description" content="K·T·B·R·S·N·J·E 타입 열전대와 PT100 측온저항체를 현장 조건에 맞춰 설계·제작하는 산업용 온도센서 전문 제조 씨에스테크(CSTech)입니다.">
+<meta property="og:url" content="https://cstechsensor.com/">
+<meta property="og:image" content="https://cstechsensor.com/img/field-head.jpg">
+<meta property="og:image:width" content="1100">
+<meta property="og:image:height" content="618">
+<meta property="og:image:alt" content="씨에스테크 헤드형 보호관 온도센서">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root {
+    --bg-dark: #111419;
+    --bg-dark-2: #1A1F27;
+    --bg-dark-3: #222832;
+    --bg-light: #F4F6F9;
+    --surface: #FFFFFF;
+    --line-light: #E2E6EC;
+    --line-dark: rgba(255,255,255,0.12);
+    --text-dark: #14181F;
+    --text-muted: #525B69;
+    --text-inv: #F4F6F9;
+    --text-inv-muted: #A6B0BE;
+    --accent: #D94E1F;
+    --accent-hover: #BF4218;
+    --accent-soft: #FF8E66;
+    --radius: 12px;
+    --font-display: "Do Hyeon", "Pretendard", sans-serif;
+    --font-body: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: "JetBrains Mono", "Pretendard", monospace;
+    --max-w: 1120px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: var(--font-body);
+    background: var(--bg-light);
+    color: var(--text-dark);
+    line-height: 1.6;
+    overflow-x: hidden;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  img { display: block; max-width: 100%; }
+  a { color: inherit; text-decoration: none; }
+  button { font-family: inherit; cursor: pointer; border: none; background: none; }
+
+  .wrap {
+    width: 100%;
+    max-width: var(--max-w);
+    margin: 0 auto;
+    padding: 0 18px;
+  }
+
+  /* Sticky Top Header — mobile full-width logo */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(255,255,255,0.97);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line-light);
+  }
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 92px;
+    padding: 10px 0;
+    gap: 16px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-width: 0;
+  }
+  .brand img {
+    width: 100%;
+    max-width: 440px;
+    height: auto;
+    max-height: 108px;
+    object-fit: contain;
+  }
+  .nav-links {
+    display: none;
+    align-items: center;
+    gap: 15px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #2B3340;
+    white-space: nowrap;
+  }
+  .nav-links a:hover { color: var(--accent); }
+  .nav-tel {
+    display: none;
+    align-items: center;
+    gap: 6px;
+    background: var(--bg-dark);
+    color: #fff;
+    padding: 9px 15px;
+    border-radius: 8px;
+    font-size: 13.5px;
+    font-weight: 600;
+    white-space: nowrap;
+    min-height: 42px;
+  }
+  .nav-tel:active { transform: scale(0.97); }
+  @media (min-width: 820px) {
+    .nav {
+      justify-content: space-between;
+      height: 104px;
+      padding: 0;
+    }
+    .brand { width: auto; justify-content: flex-start; }
+    .brand img { width: auto; height: 78px; max-height: 78px; }
+    .nav-links { display: flex; }
+    .nav-tel { display: inline-flex; }
+  }
+  @media (min-width: 820px) and (max-width: 979px) {
+    .nav { gap: 10px; }
+    .brand img { height: 56px; max-height: 56px; }
+    .nav-links { gap: 11px; font-size: 12.5px; }
+    .nav-tel { padding: 8px 12px; font-size: 12.5px; }
+  }
+
+  /* Hero */
+  .hero {
+    position: relative;
+    background: var(--bg-dark);
+    color: var(--text-inv);
+    overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background-image: url("img/field-head.jpg");
+    background-size: cover;
+    background-position: center 42%;
+    opacity: 0.34;
+  }
+  .hero-scrim {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(17,20,25,0.72) 0%, rgba(17,20,25,0.90) 70%, #111419 100%);
+  }
+  .hero-inner {
+    position: relative;
+    z-index: 2;
+    padding: 14px 18px 42px;
+  }
+  @media (min-width: 780px) {
+    .hero-inner { padding: 40px 18px 60px; }
+  }
+  .hero-brand {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 14px;
+    font-family: var(--font-display);
+    font-size: clamp(26px, 5vw, 40px);
+    color: #FFFFFF;
+    line-height: 1.1;
+  }
+  .hero-brand span {
+    font-family: var(--font-mono);
+    font-size: clamp(13px, 2vw, 17px);
+    color: var(--accent-soft);
+    font-weight: 700;
+  }
+  .hero h1 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: clamp(31px, 6vw, 54px);
+    line-height: 1.16;
+    max-width: 760px;
+  }
+  .hero h1 span { color: #FF7B4D; }
+  .hero p {
+    margin-top: 16px;
+    max-width: 600px;
+    font-size: clamp(15px, 2vw, 17.5px);
+    color: #D2DAE4;
+  }
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 26px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 46px;
+    padding: 0 20px;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: 700;
+    transition: background .15s, transform .1s;
+  }
+  .btn:active { transform: scale(0.97); }
+  .btn-primary { background: var(--accent); color: #fff; }
+  .btn-primary:hover { background: var(--accent-hover); }
+  .btn-ghost {
+    background: rgba(255,255,255,0.10);
+    border: 1px solid rgba(255,255,255,0.28);
+    color: #fff;
+  }
+  .btn-ghost:hover { background: rgba(255,255,255,0.18); }
+
+  .metrics {
+    position: relative;
+    z-index: 2;
+    border-top: 1px solid var(--line-dark);
+    background: rgba(17,20,25,0.88);
+  }
+  .metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    padding: 18px 18px;
+  }
+  .metric strong {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: clamp(14px, 2.4vw, 21px);
+    color: #fff;
+  }
+  .metric span {
+    display: block;
+    font-size: 12px;
+    color: var(--text-inv-muted);
+    margin-top: 2px;
+  }
+
+  /* Sections */
+  section { padding: 50px 0; }
+  @media (min-width: 780px) { section { padding: 70px 0; } }
+  .sec-dark { background: var(--bg-dark); color: var(--text-inv); }
+  .sec-white { background: var(--surface); }
+  .sec-soft { background: var(--bg-light); }
+  .sec-head { margin-bottom: 26px; }
+  .sec-head h2 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: clamp(25px, 4vw, 35px);
+    line-height: 1.22;
+  }
+  .sec-head p {
+    margin-top: 8px;
+    font-size: 15px;
+    color: var(--text-muted);
+    max-width: 680px;
+  }
+  .sec-dark .sec-head p { color: var(--text-inv-muted); }
+
+  /* About / Greeting & Philosophy */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  @media (min-width: 820px) {
+    .about-grid { grid-template-columns: 1.15fr 1fr; gap: 36px; align-items: start; }
+  }
+  .greeting-card {
+    background: var(--bg-light);
+    border: 1px solid var(--line-light);
+    border-radius: var(--radius);
+    padding: 22px 20px;
+  }
+  .greeting-card h3 {
+    font-size: 17px;
+    font-weight: 800;
+    margin-bottom: 12px;
+    color: var(--text-dark);
+  }
+  .greeting-card p {
+    font-size: 15px;
+    color: #2B3340;
+    margin-bottom: 12px;
+  }
+  .greeting-card p:last-child { margin-bottom: 0; }
+  .greeting-sign {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid var(--line-light);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 13.5px;
+    color: var(--text-muted);
+    font-weight: 600;
+  }
+
+  .phil-card {
+    background: var(--bg-dark);
+    color: var(--text-inv);
+    border-radius: var(--radius);
+    padding: 22px 20px;
+  }
+  .phil-card h3 {
+    font-size: 17px;
+    font-weight: 800;
+    margin-bottom: 14px;
+  }
+  .phil-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .phil-item {
+    background: var(--bg-dark-2);
+    border: 1px solid var(--line-dark);
+    border-radius: 10px;
+    padding: 13px 12px;
+  }
+  .phil-item strong {
+    display: block;
+    font-size: 14.5px;
+    color: var(--accent-soft);
+  }
+  .phil-item span {
+    display: block;
+    font-size: 12.5px;
+    color: #D2DAE4;
+    margin-top: 4px;
+    line-height: 1.4;
+  }
+  .phil-eq {
+    margin-top: 14px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    background: rgba(217,78,31,0.14);
+    border: 1px solid rgba(217,78,31,0.34);
+    text-align: center;
+    font-size: 14px;
+    font-weight: 700;
+    color: #FFE4DA;
+  }
+
+  /* Clients */
+  .clients-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  @media (min-width: 720px) {
+    .clients-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
+  }
+  .client-card {
+    background: var(--surface);
+    border: 1px solid var(--line-light);
+    border-radius: var(--radius);
+    padding: 18px 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .client-card.span-2 { grid-column: span 2; }
+  @media (min-width: 720px) { .client-card.span-2 { grid-column: span 1; } }
+  .client-name {
+    font-size: 17px;
+    font-weight: 800;
+    color: var(--text-dark);
+  }
+  .client-item {
+    font-size: 13px;
+    color: var(--text-muted);
+    background: var(--bg-light);
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-weight: 600;
+  }
+
+  /* Tabs */
+  .tabs-wrap {
+    min-width: 0;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin-bottom: 20px;
+    padding-bottom: 4px;
+  }
+  .tabs {
+    display: flex;
+    gap: 8px;
+    width: max-content;
+  }
+  .tab {
+    min-height: 44px;
+    padding: 0 16px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #CBD3DE;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.14);
+    white-space: nowrap;
+    transition: all .15s;
+  }
+  .tab.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+  .tab:active { transform: scale(0.96); }
+  .tab-light {
+    color: #3A4352;
+    background: #FFFFFF;
+    border: 1px solid var(--line-light);
+  }
+  .tab-light.active {
+    background: var(--bg-dark);
+    border-color: var(--bg-dark);
+    color: #FFFFFF;
+  }
+
+  /* Product Grid */
+  .prod-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  @media (min-width: 680px) {
+    .prod-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  }
+  @media (min-width: 1000px) {
+    .prod-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+  }
+  .prod-card {
+    background: var(--bg-dark-2);
+    border: 1px solid var(--line-dark);
+    border-radius: var(--radius);
+    overflow: hidden;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    transition: transform .15s, border-color .15s;
+  }
+  .prod-card:hover { border-color: rgba(255,123,77,0.65); }
+  .prod-card:active { transform: scale(0.98); }
+  .prod-card.hidden { display: none; }
+  .prod-img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    background: #1C2026;
+  }
+  .prod-body {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+  }
+  .prod-cat {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--accent-soft);
+    font-weight: 700;
+  }
+  .prod-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.35;
+  }
+  .prod-sub {
+    font-size: 12px;
+    color: var(--text-inv-muted);
+    line-height: 1.4;
+  }
+
+  /* Field Installations */
+  .field-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  @media (min-width: 680px) {
+    .field-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  }
+  @media (min-width: 1024px) {
+    .field-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+  }
+  .field-card {
+    background: var(--surface);
+    border: 1px solid var(--line-light);
+    border-radius: var(--radius);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .field-card--wide { grid-column: 1 / -1; }
+  @media (min-width: 680px) {
+    .field-card--wide { grid-column: span 2; }
+  }
+  .field-card img {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    object-position: 50% 50%;
+    background: #1C2026;
+  }
+  .field-card--wide img {
+    aspect-ratio: 16 / 10;
+  }
+  .field-body { padding: 12px 12px 14px; display: flex; flex-direction: column; flex: 1; }
+  .field-body strong { display: block; font-size: 14px; line-height: 1.35; color: var(--text-dark); }
+  .field-body p { font-size: 12.5px; line-height: 1.5; color: var(--text-muted); margin-top: 5px; }
+  .ai-note { display: inline-block; margin-top: auto; padding-top: 8px; font-size: 11px; line-height: 1.4; color: #7A8594; }
+  @media (min-width: 680px) {
+    .field-body { padding: 15px 16px; }
+    .field-body strong { font-size: 16px; }
+    .field-body p { font-size: 13.5px; }
+    .ai-note { font-size: 11.5px; }
+  }
+
+  /* Technical Reference Tables */
+  .tech-panel { display: none; }
+  .tech-panel.active { display: block; }
+  .table-scroll {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    background: var(--surface);
+    border: 1px solid var(--line-light);
+    border-radius: var(--radius);
+  }
+  table.spec-tbl {
+    width: 100%;
+    min-width: 640px;
+    border-collapse: collapse;
+    font-size: 13.5px;
+    text-align: left;
+  }
+  table.spec-tbl th {
+    background: var(--bg-dark);
+    color: #fff;
+    padding: 11px 12px;
+    font-weight: 700;
+    white-space: nowrap;
+    font-size: 12.5px;
+  }
+  table.spec-tbl td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--line-light);
+    color: #2B3340;
+    vertical-align: top;
+  }
+  table.spec-tbl tr:last-child td { border-bottom: none; }
+  table.spec-tbl tr:nth-child(even) td { background: #F9FAFC; }
+  .sym {
+    font-family: var(--font-mono);
+    font-weight: 800;
+    color: var(--accent);
+    white-space: nowrap;
+  }
+  .rtd-highlights {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+  @media (min-width: 720px) {
+    .rtd-highlights { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  }
+  .rtd-hi {
+    background: var(--surface);
+    border: 1px solid var(--line-light);
+    border-radius: 10px;
+    padding: 13px 14px;
+  }
+  .rtd-hi small { display: block; font-size: 11.5px; color: var(--text-muted); font-weight: 600; }
+  .rtd-hi strong { display: block; font-size: 15px; color: var(--text-dark); margin-top: 3px; font-family: var(--font-mono); }
+  .tech-note {
+    margin-top: 10px;
+    font-size: 12.5px;
+    color: var(--text-muted);
+  }
+  .tech-subhead {
+    font-size: 15px;
+    font-weight: 800;
+    margin: 22px 0 10px;
+    color: var(--text-dark);
+  }
+
+  /* Process Steps (6 steps + certificate) */
+  .steps-6 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  @media (min-width: 760px) {
+    .steps-6 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  }
+  @media (min-width: 1020px) {
+    .steps-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
+  }
+  .step {
+    background: var(--bg-light);
+    border: 1px solid var(--line-light);
+    border-radius: var(--radius);
+    padding: 16px 14px;
+  }
+  .step-num {
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--accent);
+  }
+  .step h3 { font-size: 15px; margin-top: 6px; line-height: 1.3; }
+  .step p { font-size: 12.5px; color: var(--text-muted); margin-top: 6px; line-height: 1.45; }
+  .cert-bar {
+    margin-top: 14px;
+    background: #FFF4F0;
+    border: 1px solid rgba(217,78,31,0.32);
+    color: #8F2E0E;
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  .spec-box {
+    margin-top: 22px;
+    background: var(--bg-dark);
+    color: var(--text-inv);
+    border-radius: var(--radius);
+    padding: 20px;
+  }
+  .spec-box strong { display: block; font-size: 15px; margin-bottom: 12px; }
+  .spec-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+    font-size: 13.5px;
+    color: #D2DAE4;
+  }
+  @media (min-width: 680px) {
+    .spec-list { grid-template-columns: repeat(2, 1fr); gap: 10px 20px; }
+  }
+  @media (min-width: 960px) {
+    .spec-list { grid-template-columns: repeat(3, 1fr); }
+  }
+  .spec-item {
+    background: var(--bg-dark-2);
+    border: 1px solid var(--line-dark);
+    border-radius: 8px;
+    padding: 10px 12px;
+  }
+  .spec-item b { display: block; font-size: 12px; color: var(--accent-soft); font-family: var(--font-mono); margin-bottom: 2px; }
+
+  /* Equipment & Workshop */
+  .cal-card {
+    display: grid;
+    grid-template-columns: 1fr;
+    background: var(--bg-dark-2);
+    border: 1px solid var(--line-dark);
+    border-radius: var(--radius);
+    overflow: hidden;
+    margin-bottom: 16px;
+  }
+  @media (min-width: 820px) {
+    .cal-card { grid-template-columns: 1.2fr 1fr; align-items: stretch; }
+  }
+  .cal-media {
+    background: #1B1D21;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 190px;
+  }
+  .cal-media img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .cal-body { padding: 18px 20px 22px; }
+  .eq-tag {
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    color: var(--accent-soft);
+  }
+  .cal-body h3 { font-size: 20px; margin-top: 5px; color: #fff; }
+  .cal-body > p { font-size: 14px; color: #CBD3DE; margin-top: 8px; }
+  .cal-list { list-style: none; margin-top: 12px; display: grid; gap: 8px; }
+  .cal-list li {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid var(--line-dark);
+    border-radius: 8px;
+    padding: 9px 12px;
+    font-size: 13px;
+    color: #DDE3EB;
+  }
+  .cal-list b { color: #fff; }
+  .cal-readout {
+    margin-top: 12px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: rgba(217,78,31,0.14);
+    border: 1px solid rgba(217,78,31,0.34);
+    font-family: var(--font-mono);
+    font-size: 12.5px;
+    line-height: 1.5;
+    color: #FFE4DA;
+  }
+  .equip-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  @media (min-width: 680px) {
+    .equip-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  }
+  .equip-card {
+    background: var(--bg-dark-2);
+    border: 1px solid var(--line-dark);
+    border-radius: var(--radius);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .equip-media {
+    aspect-ratio: 4 / 3;
+    background: #1B1D21;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .equip-media img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .equip-body { padding: 11px 13px 14px; }
+  .equip-body strong { display: block; font-size: 14.5px; color: #fff; line-height: 1.35; }
+  .equip-body span { display: block; font-size: 12.5px; color: var(--text-inv-muted); margin-top: 4px; line-height: 1.45; }
+  .equip-wide {
+    margin-top: 16px;
+    background: var(--bg-dark-2);
+    border: 1px solid var(--line-dark);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .equip-wide img { width: 100%; max-height: 440px; object-fit: cover; object-position: center 35%; }
+  .equip-wide-body { padding: 14px 16px 16px; }
+  .equip-wide-body strong { display: block; font-size: 16px; color: #fff; }
+  .equip-wide-body span { display: block; font-size: 13px; color: var(--text-inv-muted); margin-top: 4px; }
+
+  /* Accessories */
+  .acc-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  @media (min-width: 720px) {
+    .acc-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+  }
+  .acc-card {
+    background: var(--surface);
+    border: 1px solid var(--line-light);
+    border-radius: var(--radius);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .acc-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #1B1D21; }
+  .acc-body { padding: 14px 15px 16px; }
+  .acc-body h3 { font-size: 16px; color: var(--text-dark); }
+  .acc-body p { font-size: 13px; color: var(--text-muted); margin-top: 6px; }
+  .acc-body ul { list-style: none; margin-top: 8px; display: grid; gap: 4px; }
+  .acc-body li { font-size: 12.5px; color: #2B3340; line-height: 1.45; }
+  .acc-body li::before { content: "· "; color: var(--accent); font-weight: 800; }
+  .color-codes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 18px;
+  }
+  .color-codes-title {
+    width: 100%;
+    font-size: 13.5px;
+    font-weight: 800;
+    color: var(--text-dark);
+    margin-bottom: 2px;
+  }
+  .cc-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 11px;
+    border-radius: 999px;
+    background: var(--surface);
+    border: 1px solid var(--line-light);
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--text-dark);
+  }
+  .cc-chip i {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+    border: 1px solid rgba(0,0,0,0.2);
+  }
+
+  /* Contact & Footer */
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  @media (min-width: 780px) {
+    .contact-grid { grid-template-columns: 1.25fr 1fr; gap: 28px; }
+  }
+  .contact-card {
+    background: var(--bg-dark-2);
+    border: 1px solid var(--line-dark);
+    border-radius: var(--radius);
+    padding: 22px;
+  }
+  .contact-logo {
+    display: inline-flex;
+    align-items: center;
+    background: #FFFFFF;
+    border-radius: 12px;
+    padding: 12px 18px;
+    margin-bottom: 18px;
+    max-width: 100%;
+  }
+  .contact-logo img { height: 58px; max-width: 100%; width: auto; object-fit: contain; }
+  .contact-row {
+    display: flex;
+    gap: 14px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line-dark);
+    font-size: 14.5px;
+  }
+  .contact-row:last-child { border-bottom: none; }
+  .contact-row dt {
+    width: 82px;
+    flex-shrink: 0;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--text-inv-muted);
+    padding-top: 2px;
+  }
+  .contact-row dd { color: #fff; font-weight: 600; word-break: break-all; }
+  .contact-row a { text-decoration: underline; text-underline-offset: 3px; }
+
+  .channel-links { display: flex; flex-direction: column; gap: 10px; }
+  .ch-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 54px;
+    padding: 0 16px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid var(--line-dark);
+    color: #fff;
+    font-size: 14.5px;
+    font-weight: 600;
+  }
+  .ch-btn:active { transform: scale(0.98); }
+  .ch-btn span { font-size: 12.5px; color: var(--text-inv-muted); font-weight: 400; margin-left: 6px; }
+  .tel-box {
+    margin-top: 14px;
+    background: rgba(217,78,31,0.14);
+    border: 1px solid rgba(217,78,31,0.34);
+    border-radius: 10px;
+    padding: 14px 16px;
+    font-size: 13.5px;
+    color: #FFE4DA;
+  }
+  .tel-box a {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 8px;
+    min-height: 42px;
+    padding: 0 16px;
+    border-radius: 8px;
+    background: var(--accent);
+    color: #fff;
+    font-weight: 700;
+  }
+
+  footer {
+    background: #0B0D11;
+    color: #8892A2;
+    font-size: 12.5px;
+    padding: 20px 0 calc(24px + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--line-dark);
+    text-align: center;
+  }
+
+  /* Product Modal */
+  .modal-bg {
+    position: fixed;
+    inset: 0;
+    z-index: 80;
+    background: rgba(8,10,14,0.78);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+  .modal-bg.open { display: flex; }
+  .modal {
+    width: 100%;
+    max-width: 520px;
+    max-height: 88vh;
+    overflow-y: auto;
+    background: #1A1F27;
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.16);
+    border-radius: 16px;
+  }
+  .modal img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    background: #111419;
+  }
+  .modal-body { padding: 18px 20px 22px; }
+  .modal-body h3 { font-size: 20px; margin-top: 4px; }
+  .modal-desc { font-size: 14px; color: #CBD3DE; margin-top: 10px; line-height: 1.55; }
+  .modal-spec {
+    margin-top: 14px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-size: 13px;
+    color: #DDE3EB;
+  }
+  .modal-spec div + div { margin-top: 6px; }
+  .modal-actions { display: flex; gap: 10px; margin-top: 16px; }
+  .modal-actions .btn { flex: 1; font-size: 14px; min-height: 44px; padding: 0 12px; }
+
+  /* ===== Language banner (KO / EN) ===== */
+  .lang-banner {
+    background: #0B0D11;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+  .banner-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 50px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+  }
+  .banner-note {
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: #8E99A8;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    min-width: 0;
+  }
+  .lang-switch {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    margin-left: auto;
+    border: 1px solid rgba(255,255,255,0.26);
+    border-radius: 999px;
+    overflow: hidden;
+    background: rgba(255,255,255,0.05);
+  }
+  .lang-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    min-width: 56px;
+    padding: 0 14px;
+    font-family: var(--font-mono);
+    font-size: 13.5px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: #C7D0DC;
+    transition: background .15s;
+  }
+  .lang-btn + .lang-btn { border-left: 1px solid rgba(255,255,255,0.26); }
+  .lang-btn[aria-pressed="true"] { background: var(--accent); color: #fff; }
+  .lang-btn:active { transform: scale(0.96); }
+  @media (max-width: 560px) {
+    .banner-note { display: none; }
+    .banner-inner { justify-content: flex-end; }
+  }
+
+  /* Hero language pill */
+  .hero-top {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 8px;
+  }
+  .hero-lang {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    padding: 0 15px;
+    border-radius: 999px;
+    border: 1px solid rgba(255,255,255,0.30);
+    background: rgba(255,255,255,0.08);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: background .15s;
+  }
+  .hero-lang:hover { background: rgba(255,255,255,0.16); }
+  .hero-lang:active { transform: scale(0.97); }
+  html.lang-en .hero-brand span { display: none; }
+  html.lang-en .contact-row dd { word-break: normal; overflow-wrap: anywhere; }
+
+</style>
+</head>
+<body>
+
+<div class="lang-banner">
+  <div class="wrap banner-inner">
+    <span class="banner-note">CSTECH · 산업용 온도센서 전문 제조</span>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button class="lang-btn" type="button" data-lang="ko" aria-pressed="true">KO</button>
+      <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <img src="img/logo.png" alt="씨에스테크 CSTech 로고">
+    </a>
+    <nav class="nav-links" aria-label="주요 메뉴">
+      <a href="#about">회사소개</a>
+      <a href="#clients">거래처</a>
+      <a href="#products">제품라인업</a>
+      <a href="#equipment">보유설비</a>
+      <a href="#tech">기술자료</a>
+      <a href="#process">제작흐름</a>
+      <a href="#contact">연락처</a>
+    </nav>
+    <a class="nav-tel" href="tel:031-366-2410">전화 문의</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" style="padding:0;">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-scrim" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <div class="hero-top">
+        <button class="hero-lang" id="heroLang" data-i18n-skip type="button">View in English</button>
+      </div>
+      <div class="hero-brand">씨에스테크 <span>CSTECH</span></div>
+      <h1>기본을 지키는 정밀 계측,<br><span>산업용 온도센서</span> 전문 제조</h1>
+      <p>2014년 설립된 씨에스테크(CSTech)는 K·T·B·R·S·N·J·E 열전대와 PT100~10000Ω 측온저항체를 설비 환경에 맞춰 설계·제작합니다.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#products">제품 28종 보기</a>
+        <a class="btn btn-ghost" href="tel:031-366-2410">031-366-2410</a>
+      </div>
+    </div>
+    <div class="metrics">
+      <div class="wrap metrics-grid">
+        <div class="metric">
+          <strong>SINCE 2014</strong>
+          <span>온도센서 전문 제조</span>
+        </div>
+        <div class="metric">
+          <strong>열전대 · RTD</strong>
+          <span>맞춤 설계 · 성적서</span>
+        </div>
+        <div class="metric">
+          <strong>화성 팔탄면</strong>
+          <span>경기도 화성시 소재</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT & PHILOSOPHY -->
+  <section id="about" class="sec-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>인사말 및 경영이념</h2>
+        <p>철저한 품질관리와 기술정신으로 시작과 끝을 책임지는 온도센서 파트너입니다.</p>
+      </div>
+      <div class="about-grid">
+        <div class="greeting-card">
+          <h3>인사말</h3>
+          <p>2014년 씨에스테크를 설립하여 온도센서 전문업체로서 무한도전의 정신으로 온도센서 분야의 리더가 되기 위하여 노력하고 있습니다.</p>
+          <p>기본을 중시하여 철저한 품질관리를 통해 시작과 끝을 책임지겠다는 마음으로 고객님의 기대에 부응하도록 최선을 다하고 있습니다.</p>
+          <p>씨에스테크는 최고의 기술정신으로 최고의 제품을 공급하고자 혼신을 다할 것을 약속드립니다.</p>
+          <div class="greeting-sign">
+            <span>CSTECH (씨에스테크)</span>
+            <span>업종: 제조업 · 온도센서 및 계측기기</span>
+          </div>
+        </div>
+        <div class="phil-card">
+          <h3>경영이념</h3>
+          <div class="phil-grid">
+            <div class="phil-item">
+              <strong>Customer</strong>
+              <span>고객의 요구사항을 적극 반영합니다.</span>
+            </div>
+            <div class="phil-item">
+              <strong>품질</strong>
+              <span>품질을 자부합니다.</span>
+            </div>
+            <div class="phil-item">
+              <strong>정밀성</strong>
+              <span>정밀한 제품으로 보답합니다.</span>
+            </div>
+            <div class="phil-item">
+              <strong>경영정책</strong>
+              <span>경영정책을 확실히 합니다.</span>
+            </div>
+          </div>
+          <div class="phil-eq">씨에스테크 + 온도센서 → Customer (고객 만족)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENTS -->
+  <section id="clients" class="sec-soft" style="border-top:1px solid var(--line-light);">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>주 거래처 및 납품실적</h2>
+        <p>다양한 산업 현장의 요구 사양에 맞춰 RTD 및 열전대 온도센서를 제작·납품하고 있습니다.</p>
+      </div>
+      <div class="clients-grid">
+        <div class="client-card">
+          <div class="client-name">㈜효성</div>
+          <div class="client-item">RTD 온도센서</div>
+        </div>
+        <div class="client-card">
+          <div class="client-name">㈜원익IPS</div>
+          <div class="client-item">표면 온도센서</div>
+        </div>
+        <div class="client-card">
+          <div class="client-name">㈜SK</div>
+          <div class="client-item">RTD 온도센서</div>
+        </div>
+        <div class="client-card">
+          <div class="client-name">㈜뉴인텍</div>
+          <div class="client-item">열전대 온도센서</div>
+        </div>
+        <div class="client-card span-2">
+          <div class="client-name">이외 다수 업체</div>
+          <div class="client-item">소각로 R타입, 히터 등 다수 제작·납품</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="sec-dark">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>주요 제품 라인업</h2>
+        <p>제품을 누르면 상세 구조와 주요 적용 설비를 확인할 수 있습니다. 모든 사양은 현장 조건에 맞춰 변경 제작됩니다.</p>
+      </div>
+
+      <div class="tabs-wrap">
+        <div class="tabs" role="tablist" aria-label="제품 분류">
+          <button class="tab active" data-filter="all" type="button">전체 (28)</button>
+          <button class="tab" data-filter="thermocouple" type="button">열전대 (K·T·B) (11)</button>
+          <button class="tab" data-filter="rtd" type="button">PT100 측온저항체 (12)</button>
+          <button class="tab" data-filter="head" type="button">헤드·특수형 (5)</button>
+        </div>
+      </div>
+
+      <div class="prod-grid" id="prodGrid"></div>
+    </div>
+  </section>
+
+  <!-- FIELD INSTALLATIONS -->
+  <section id="fields" class="sec-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>현장 적용 예시</h2>
+        <p>블로그와 유튜브 쇼츠에서 소개한 현장을 포함해, 센서의 타입·재질·체결 구조에 맞는 실제 산업 공정 적용 예시 12종입니다.</p>
+      </div>
+      <div class="field-grid">
+        <article class="field-card field-card--wide">
+          <img src="img/field-head.jpg" alt="화학 식품 반응 배관 후육 플랜지 4볼트 체결 예시">
+          <div class="field-body">
+            <strong>화학·식품 반응 배관 (후육 플랜지형)</strong>
+            <p>방수 알루미늄 단자헤드와 4볼트 스테인리스 플랜지 체결로 배관 내부 온도를 안정적으로 측정합니다.</p>
+            <span class="ai-note">※ 현장 설치 예시 (AI 연출 이미지)</span>
+          </div>
+        </article>
+        <article class="field-card field-card--wide">
+          <img src="img/field-m10.jpg" alt="사출성형기 배럴 히터 블록 M10 스프링 나사산 센서 설치 예시">
+          <div class="field-body">
+            <strong>사출성형기·압출기 배럴 (M10 스프링형)</strong>
+            <p>진동과 배선 꺾임이 잦은 히터 블록에 코일 스프링과 SUS 편조 실드선으로 단선을 예방합니다.</p>
+            <span class="ai-note">※ 현장 설치 예시 (AI 연출 이미지)</span>
+          </div>
+        </article>
+        <article class="field-card field-card--wide">
+          <img src="img/field-fiberglass.jpg" alt="건조로 열처리 설비 벽면 설치 예시">
+          <div class="field-body">
+            <strong>건조로·열처리 설비 벽면 (Ø6.4 / PT 1/8)</strong>
+            <p>고온 환경에 강한 유리섬유 보상도선과 니플 체결로 설비 벽면에 견고하게 고정됩니다.</p>
+            <span class="ai-note">※ 현장 설치 예시 (AI 연출 이미지)</span>
+          </div>
+        </article>
+        <article class="field-card field-card--wide">
+          <img src="img/field-kapton.jpg" alt="전자 PCB 표면 온도 계측 설치 예시">
+          <div class="field-body">
+            <strong>전자·PCB 표면 온도 계측 (캡톤 보상도선)</strong>
+            <p>얇은 폴리이미드(캡톤) 와이어를 측정 표면에 밀착 부착하고 노란색 K타입 커넥터로 즉시 계측합니다.</p>
+            <span class="ai-note">※ 현장 설치 예시 (AI 연출 이미지)</span>
+          </div>
+        </article>
+        <article class="field-card">
+          <img src="img/field-elbow-cleanroom.jpg" alt="반도체 클린룸 공정 배관에 L자형 90도 엘보 니플 쉬스 온도센서를 체결한 현장 설치 예시" style="object-position: 50% 50%" loading="lazy">
+          <div class="field-body">
+            <strong>반도체 클린룸 공정 배관 (L자형 90° 엘보형)</strong>
+            <p>니플로 체결한 뒤 90° 엘보에서 측면으로 배선을 빼내 좁은 클린룸 공간에서도 간섭 없이 설치합니다.</p>
+            <span class="ai-note">※ 현장 설치 예시 (AI 연출 이미지)</span>
+          </div>
+        </article>
+        <article class="field-card">
+          <img src="img/field-bolt-motor.jpg" alt="산업용 모터 하우징에 볼트형 육각 나사산 미니 온도센서를 렌치로 밀착 체결한 현장 설치 예시" style="object-position: 50% 30%" loading="lazy">
+          <div class="field-body">
+            <strong>산업용 모터·감속기 하우징 (볼트형 육각 나사산)</strong>
+            <p>육각 볼트 머리를 모터 하우징 가공면에 완전히 밀착 체결하고 SUS 편조 실드선으로 진동 환경에서도 배선을 보호합니다.</p>
+            <span class="ai-note">※ 현장 설치 예시 (AI 연출 이미지)</span>
+          </div>
+        </article>
+        <article class="field-card">
+          <img src="img/field-kmini-chamber.jpg" alt="이차전지·전자 연구실 온도 시험 챔버 포트에 K-TYPE 노란색 미니 커넥터 일체형 쉬스 온도센서를 직결한 현장 설치 예시" style="object-position: 50% 50%" loading="lazy">
+          <div class="field-body">
+            <strong>이차전지·전자 연구실 온도 시험 챔버 (K-TYPE 미니 커넥터 일체형)</strong>
+            <p>챔버 포트에 쉬스 프로브를 체결하고 노란색 미니 커넥터로 데이터 로거와 바로 연결해 85°C 부근의 시험 온도를 측정합니다.</p>
+            <span class="ai-note">※ 현장 설치 예시 (AI 연출 이미지)</span>
+          </div>
+        </article>
+        <article class="field-card">
+          <img src="img/field-pt100-block.jpg" alt="식품·제약 자동 포장 열접착 라인 히팅 플레이트에 PT100 3선식 사각 블록형 표면 부착 온도센서를 설치한 현장 설치 예시" style="object-position: 50% 15%" loading="lazy">
+          <div class="field-body">
+            <strong>식품·제약 자동 포장 열접착 라인 (사각 블록형)</strong>
+            <p>히팅 플레이트 표면에 사각 블록형 PT100 센서를 밀착시켜 열접착 온도를 직접 측정하고, 단자함에서 3선식 배선을 정리합니다.</p>
+            <span class="ai-note">※ 현장 설치 예시 (AI 연출 이미지)</span>
+          </div>
+        </article>
+        <article class="field-card">
+          <img src="img/field-pt100-probe-chiller.jpg" alt="HVAC 칠러 냉각수 배관에 PT100 3선식 절연 프로브 온도센서를 설치한 현장 설치 예시" style="object-position: 50% 50%" loading="lazy">
+          <div class="field-body">
+            <strong>HVAC 칠러 냉각수 배관 (절연 프로브 · SUS 실드선)</strong>
+            <p>칠러 배관 포트에 절연 프로브를 체결해 4~5°C 냉각수 온도를 측정하고 SUS 편조 실드선으로 단자함까지 연결합니다.</p>
+            <span class="ai-note">※ 현장 설치 예시 (AI 연출 이미지)</span>
+          </div>
+        </article>
+        <article class="field-card">
+          <img src="img/field-pt100-capsule.jpg" alt="바이오·정밀 분석 장비 스테인리스 온도 블록에 PT100 3선식 소형 캡슐형 테프론 와이어 온도센서를 설치한 현장 설치 예시" style="object-position: 50% 50%" loading="lazy">
+          <div class="field-body">
+            <strong>바이오·정밀 분석 장비 온도 블록 (소형 캡슐형)</strong>
+            <p>스테인리스 온도 블록에 소형 캡슐 센서를 매립하고 테프론 리드선을 단자대 1·2·3번(레드 1선·화이트 2선)에 연결해 37°C 부근을 측정합니다.</p>
+            <span class="ai-note">※ 현장 설치 예시 (AI 연출 이미지)</span>
+          </div>
+        </article>
+        <article class="field-card">
+          <img src="img/field-b-ceramic-furnace.jpg" alt="세라믹 소성로 내화 벽돌 포트에 B-TYPE 세라믹 보호관 고온용 헤드형 열전대를 설치한 현장 설치 예시" style="object-position: 50% 80%" loading="lazy">
+          <div class="field-body">
+            <strong>세라믹 소성로·유리용해로 (B-TYPE 헤드형)</strong>
+            <p>내화 벽돌 포트에 백색 알루미나 세라믹 보호관을 삽입하고 방수 알루미늄 헤드로 1450°C 고온을 측정합니다.</p>
+            <span class="ai-note">※ 현장 설치 예시 (AI 연출 이미지)</span>
+          </div>
+        </article>
+        <article class="field-card">
+          <img src="img/field-multipoint-reactor.jpg" alt="반응기·열분해 타워에 K-TYPE 다점(멀티 포인트) 쉬스 온도센서 5가닥을 설치한 현장 설치 예시" style="object-position: 50% 50%" loading="lazy">
+          <div class="field-body">
+            <strong>반응기·열분해 타워 (다점 5포인트)</strong>
+            <p>길이가 다른 쉬스 프로브 5가닥을 브래킷으로 정렬해 반응기 깊이별 온도를 한 번에 측정하고, 5채널 계기판에서 동시에 확인합니다.</p>
+            <span class="ai-note">※ 현장 설치 예시 (AI 연출 이미지)</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EQUIPMENT & WORKSHOP -->
+  <section id="equipment" class="sec-dark">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>보유 설비</h2>
+        <p>정밀 온도 교정 시스템과 자사 제작 설비를 갖춰 소량 맞춤 제작부터 양산까지 직접 생산·검증합니다.</p>
+      </div>
+
+      <article class="cal-card">
+        <div class="cal-media">
+          <img src="img/equip-fluke-calibrator.jpg" alt="Fluke 9144 온도 교정기와 Fluke 1586A Super-DAQ 정밀 온도 스캐너" loading="lazy">
+        </div>
+        <div class="cal-body">
+          <span class="eq-tag">CALIBRATION SYSTEM</span>
+          <h3>Fluke 정밀 온도 교정 시스템</h3>
+          <p>교정 온도 소스와 정밀 온도 스캐너를 함께 운영해 제작된 센서의 온도 편차를 확인합니다.</p>
+          <ul class="cal-list">
+            <li><b>Fluke 9144</b> Field Metrology Well · 온도 교정 소스(300.00°C 설정)</li>
+            <li><b>Fluke 1586A Super-DAQ</b> Precision Temperature Scanner · 기준 온도 정밀 측정</li>
+          </ul>
+          <div class="cal-readout">교정 현장 표시값 300.04°C / 299.29°C<br>— 교정기와 스캐너의 실시간 모니터링 값</div>
+        </div>
+      </article>
+
+      <div class="equip-grid">
+        <article class="equip-card">
+          <div class="equip-media"><img src="img/equip-laser-welder.jpg" alt="CSTECH 레이저 용접기" loading="lazy"></div>
+          <div class="equip-body"><strong>레이저 용접기</strong><span>현미경형 레이저 헤드로 미세 쉬스·리드선·헤드를 정밀 용접합니다.</span></div>
+        </article>
+        <article class="equip-card">
+          <div class="equip-media"><img src="img/equip-tig-350at.jpg" alt="TIG 350AT 용접기" loading="lazy"></div>
+          <div class="equip-body"><strong>TIG 350AT 용접기</strong><span>보호관·플랜지·헤드부 등 두께 있는 부위를 용접합니다.</span></div>
+        </article>
+        <article class="equip-card">
+          <div class="equip-media"><img src="img/equip-micro-50a.jpg" alt="MICRO 50A 정밀 TIG 용접기" loading="lazy"></div>
+          <div class="equip-body"><strong>MICRO 50A 정밀 TIG 용접기</strong><span>소형 센서와 미세 단면·박판 용접에 사용합니다.</span></div>
+        </article>
+        <article class="equip-card">
+          <div class="equip-media"><img src="img/equip-hyh-50a.jpg" alt="HYH-50A 스폿 용접기" loading="lazy"></div>
+          <div class="equip-body"><strong>HYH-50A 스폿 용접기</strong><span>리드선·단자·소형 소자 접합에 사용하는 스폿 용접기입니다.</span></div>
+        </article>
+        <article class="equip-card">
+          <div class="equip-media"><img src="img/equip-hydraulic-press.jpg" alt="유압 프레스" loading="lazy"></div>
+          <div class="equip-body"><strong>유압 프레스</strong><span>단자 압착과 헤드·부품 조립에 사용합니다.</span></div>
+        </article>
+        <article class="equip-card">
+          <div class="equip-media"><img src="img/equip-drying-oven.jpg" alt="건조 오븐 DRYING OVEN" loading="lazy"></div>
+          <div class="equip-body"><strong>건조 오븐 (DRYING OVEN)</strong><span>200°C급 건조 오븐으로 부품 건조와 경화 공정을 진행합니다.</span></div>
+        </article>
+        <article class="equip-card">
+          <div class="equip-media"><img src="img/equip-sandblast.jpg" alt="샌드 블라스트" loading="lazy"></div>
+          <div class="equip-body"><strong>샌드 블라스트</strong><span>쉬스·부품의 표면 전처리와 스케일 제거에 사용합니다.</span></div>
+        </article>
+        <article class="equip-card">
+          <div class="equip-media"><img src="img/equip-cutting-machine.jpg" alt="절단기" loading="lazy"></div>
+          <div class="equip-body"><strong>절단기</strong><span>보호관·봉재·튜브를 원하는 길이로 절단합니다.</span></div>
+        </article>
+        <article class="equip-card">
+          <div class="equip-media"><img src="img/equip-auto-wire-cutter.jpg" alt="자동 와이어 절단기 (High Power Mic-PC Cutting Machine)" loading="lazy"></div>
+          <div class="equip-body"><strong>자동 와이어 절단기</strong><span>보상도선·리드선·튜브를 지정 길이로 정밀 자동 절단합니다.</span></div>
+        </article>
+        <article class="equip-card">
+          <div class="equip-media"><img src="img/equip-copper-belt-crimper.jpg" alt="정밀 동벨트 압착기" loading="lazy"></div>
+          <div class="equip-body"><strong>정밀 동벨트 압착기</strong><span>센서 리드선과 단자 접속부를 균일하고 견고하게 압착합니다.</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACCESSORIES -->
+  <section id="accessories" class="sec-white" style="border-top:1px solid var(--line-light);">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>기타 취급 품목 · 액세서리</h2>
+        <p>온도센서와 함께 사용하는 보상도선 2종과 각종 T/C 커넥터 5종, 총 7종의 액세서리를 공급합니다.</p>
+      </div>
+      <div class="acc-grid">
+        <article class="acc-card">
+          <img src="img/p17-glass-wire.jpg" alt="유리섬유 보상도선 Glass 타입" loading="lazy">
+          <div class="acc-body">
+            <h3>보상도선 · Glass 타입</h3>
+            <p>고온 환경용 유리섬유 보상도선입니다.</p>
+            <ul>
+              <li>Glass / Copper</li>
+              <li>Glass / Glass</li>
+              <li>타입·굵기·길이 맞춤 공급</li>
+            </ul>
+          </div>
+        </article>
+        <article class="acc-card">
+          <img src="img/p16-teflon-wire.jpg" alt="테프론 보상도선 Teflon 타입" loading="lazy">
+          <div class="acc-body">
+            <h3>보상도선 · 테프론 타입</h3>
+            <p>내화학·내열 테프론(PFA/FEP) 피복 보상도선입니다.</p>
+            <ul>
+              <li>Teflon(PFA) 0.127 / 0.254 mm</li>
+              <li>Teflon(FEP) 0.32 / 0.6 mm</li>
+              <li>T / K 타입 등 타입별 공급</li>
+            </ul>
+          </div>
+        </article>
+        <article class="acc-card">
+          <img src="img/p18-tc-connector.jpg" alt="각종 T/C 커넥터" loading="lazy">
+          <div class="acc-body">
+            <h3>각종 T/C 커넥터</h3>
+            <p>열전대 타입별 표준·미니 커넥터를 공급합니다.</p>
+            <ul>
+              <li>K · J · T · E · N · R · S · B 규격</li>
+              <li>표준 / 미니 커넥터</li>
+              <li>타입별 색상 규격에 맞춰 납품</li>
+            </ul>
+          </div>
+        </article>
+        <article class="acc-card">
+          <img src="img/c01-hamitherm-k-mini.jpg" alt="HAMITHERM K-TYPE 미니 커넥터 수·암 세트" loading="lazy">
+          <div class="acc-body">
+            <h3>커넥터 · HAMITHERM K-TYPE 미니 (수·암)</h3>
+            <p>소형 K-TYPE 열전대용 플랫 블레이드 미니 커넥터 수·암 세트입니다.</p>
+            <ul>
+              <li>K-TYPE (노란색) · 미니 사이즈</li>
+              <li>수(Male) + 암(Female) 1조</li>
+              <li>평판(블레이드) 핀 · 나사 고정식</li>
+            </ul>
+          </div>
+        </article>
+        <article class="acc-card">
+          <img src="img/c02-hamitherm-t-mini.jpg" alt="HAMITHERM T-TYPE 미니 커넥터 수·암 세트" loading="lazy">
+          <div class="acc-body">
+            <h3>커넥터 · HAMITHERM T-TYPE 미니 (수·암)</h3>
+            <p>소형 T-TYPE 열전대용 플랫 블레이드 미니 커넥터 수·암 세트입니다.</p>
+            <ul>
+              <li>T-TYPE (파란색) · 미니 사이즈</li>
+              <li>수(Male) + 암(Female) 1조</li>
+              <li>평판(블레이드) 핀 · 나사 고정식</li>
+            </ul>
+          </div>
+        </article>
+        <article class="acc-card">
+          <img src="img/c03-hamitherm-k-standard.jpg" alt="HAMITHERM K-TYPE 표준 커넥터 수·암 세트" loading="lazy">
+          <div class="acc-body">
+            <h3>커넥터 · HAMITHERM K-TYPE 표준 (수·암)</h3>
+            <p>일반형 K-TYPE 열전대용 원형 핀 표준 커넥터 수·암 세트입니다.</p>
+            <ul>
+              <li>K-TYPE (노란색) · 표준 사이즈</li>
+              <li>수(Male) + 암(Female) 1조</li>
+              <li>원형 핀 · 나사 고정식</li>
+            </ul>
+          </div>
+        </article>
+        <article class="acc-card">
+          <img src="img/c04-omega-3pin-rtd.jpg" alt="OMEGA 3핀 RTD 커넥터 수·암 세트" loading="lazy">
+          <div class="acc-body">
+            <h3>커넥터 · OMEGA 3핀 RTD (수·암)</h3>
+            <p>RTD 3선식에 쓰는 OMEGA 3핀 커넥터 수·암 세트입니다.</p>
+            <ul>
+              <li>RTD 3선식 · 3핀</li>
+              <li>수(Male) + 암(Female) 1조</li>
+              <li>OMEGA 표준품 (MADE IN U.S.A.)</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+      <div class="color-codes">
+        <div class="color-codes-title">열전대 · 보상도선 타입별 색상 구분 (참고용 · 국제 규격별로 상이)</div>
+        <span class="cc-chip"><i style="background:#FFD400"></i>K 노랑</span>
+        <span class="cc-chip"><i style="background:#F08A24"></i>N 주황</span>
+        <span class="cc-chip"><i style="background:#222"></i>J 검정</span>
+        <span class="cc-chip"><i style="background:#1F7AE0"></i>T 파랑</span>
+        <span class="cc-chip"><i style="background:#8E4FC0"></i>E 보라</span>
+        <span class="cc-chip"><i style="background:#1E9E57"></i>R · S 초록</span>
+        <span class="cc-chip"><i style="background:#8B8F96"></i>B 회색</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECHNICAL DATA -->
+  <section id="tech" class="sec-soft" style="border-top:1px solid var(--line-light);">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>기술 자료</h2>
+        <p>열전대(ThermoCouple) 종류·허용 오차 및 RTD(PT100~10000Ω) 소자 기본 사양입니다.</p>
+      </div>
+
+      <div class="tabs-wrap">
+        <div class="tabs" role="tablist" aria-label="기술 자료 구분">
+          <button class="tab tab-light active" data-tech="tc-types" type="button">열전대 종류·특징</button>
+          <button class="tab tab-light" data-tech="tc-tol" type="button">열전대 온도·허용오차</button>
+          <button class="tab tab-light" data-tech="rtd-spec" type="button">RTD (PT100~10000Ω)</button>
+          <button class="tab tab-light" data-tech="rtd-thinfilm" type="button">박막 RTD · 쉬스 재질</button>
+        </div>
+      </div>
+
+      <!-- TC Types -->
+      <div class="tech-panel active" id="panel-tc-types">
+        <div class="table-scroll">
+          <table class="spec-tbl">
+            <thead>
+              <tr>
+                <th>종류</th>
+                <th>구성성분 (+) / (-)</th>
+                <th>주요 특징</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="sym">B</td>
+                <td>Pt70Rh30 / Pt94Rh6</td>
+                <td>내열성과 기계적 강도가 R 열전대보다 우수하며 내열온도 1800°C까지 사용 가능합니다.</td>
+              </tr>
+              <tr>
+                <td class="sym">R</td>
+                <td>Pt87Rh13 / Pt100</td>
+                <td>정밀도·열저항·안정성이 뛰어나며 산화 환경에 적합합니다(환원성·금속성 증기 환경 불가).</td>
+              </tr>
+              <tr>
+                <td class="sym">S</td>
+                <td>Pt90Rh10 / Pt100</td>
+                <td>Pt/Rh 합금(+)과 Pt 100%(-) 조합으로, 기본 특성은 R 타입과 동일합니다.</td>
+              </tr>
+              <tr>
+                <td class="sym">N</td>
+                <td>Ni-Cr-Si / Ni-Si-Mg</td>
+                <td>니크로실(+)/나이실(-). K 타입의 개량형으로 규소(Si) 함량을 높여 내열성이 우수합니다.</td>
+              </tr>
+              <tr>
+                <td class="sym">K</td>
+                <td>Ni-Cr-Si / Ni-Al-Mn-Co</td>
+                <td>가장 널리 쓰이는 공업용 열전대. 산화·환원 환경에 강하나 일산화탄소 환경에는 부적합합니다.</td>
+              </tr>
+              <tr>
+                <td class="sym">J</td>
+                <td>Fe / Cu-Ni</td>
+                <td>환원성·수소·탄소 환경에 강하고 경제적이며 중간 온도 영역에 주로 사용됩니다(산화 환경 주의).</td>
+              </tr>
+              <tr>
+                <td class="sym">T</td>
+                <td>Cu / Cu-Ni</td>
+                <td>300°C 이하에서 고정밀도를 보이며 -200°C ~ -100°C 저온 환경에 적합합니다.</td>
+              </tr>
+              <tr>
+                <td class="sym">E</td>
+                <td>Ni-Cr / Constantan</td>
+                <td>K타입 양극(+)과 J타입 음극(-) 조합. 표면 온도 계측 및 산화 환경에 적합합니다.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="tech-note">열전대 공통 장점: 제작이 간단하고 최대 1500°C 이상 넓은 온도 범위를 측정할 수 있으며 내구성·경제성·형태 변형이 우수합니다.</p>
+      </div>
+
+      <!-- TC Tolerance -->
+      <div class="tech-panel" id="panel-tc-tol">
+        <div class="table-scroll">
+          <table class="spec-tbl">
+            <thead>
+              <tr>
+                <th>종류</th>
+                <th>최대 연속 사용온도</th>
+                <th>최대 사용온도</th>
+                <th>허용 오차 (Class-1 / Class-2)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="sym">K</td>
+                <td>-200 ~ +1250°C</td>
+                <td>-270 ~ +1372°C</td>
+                <td>0~277°C: ±1.5°C / ±2.5°C<br>277~1260°C: ±0.4% / ±0.75%</td>
+              </tr>
+              <tr>
+                <td class="sym">N</td>
+                <td>0 ~ +1250°C</td>
+                <td>-200 ~ +1300°C</td>
+                <td>0~277°C: ±1.5°C / ±2.5°C<br>277~1260°C: ±0.4% / ±0.75%</td>
+              </tr>
+              <tr>
+                <td class="sym">J</td>
+                <td>-210 ~ +750°C</td>
+                <td>-210 ~ +1200°C</td>
+                <td>0~277°C: ±1.5°C / ±2.5°C<br>277~760°C: ±0.4% / ±0.75%</td>
+              </tr>
+              <tr>
+                <td class="sym">T</td>
+                <td>-200 ~ +350°C</td>
+                <td>-270 ~ +400°C</td>
+                <td>-59~93°C: ±0.75°C / ±0.83°C<br>93~371°C: ±0.4% / ±0.75%</td>
+              </tr>
+              <tr>
+                <td class="sym">E</td>
+                <td>-200 ~ +900°C</td>
+                <td>-270 ~ +1000°C</td>
+                <td>0~316°C: ±1.25°C / ±1.7°C<br>316~870°C: ±0.4% / ±0.75%</td>
+              </tr>
+              <tr>
+                <td class="sym">S / R</td>
+                <td>0 ~ +1450°C</td>
+                <td>-50 ~ +1768°C</td>
+                <td>0~1400°C: ±0.6°C / ±1.5°C (±0.1% / ±0.25%)</td>
+              </tr>
+              <tr>
+                <td class="sym">B</td>
+                <td>0 ~ +1700°C</td>
+                <td>0 ~ +1820°C</td>
+                <td>800~1600°C: ±0.6°C / ±0.5°C (800°C 이상 ±0.1%)</td>
+              </tr>
+              <tr>
+                <td class="sym">G(W) / C(W5) / D(W3)</td>
+                <td>—</td>
+                <td>0 ~ +2320°C</td>
+                <td>0~425°C: ±4.5°C<br>425~2320°C: ±1.0%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="tech-note">※ 실제 사용 가능 온도 및 허용 오차는 보호관 재질·선경·설치 환경에 따라 달라질 수 있습니다.</p>
+      </div>
+
+      <!-- RTD Spec -->
+      <div class="tech-panel" id="panel-rtd-spec">
+        <div class="rtd-highlights">
+          <div class="rtd-hi"><small>PT 소자 제조사</small><strong>스위스 IST</strong></div>
+          <div class="rtd-hi"><small>대응 품목</small><strong>PT100 ~ 10000Ω</strong></div>
+          <div class="rtd-hi"><small>적용 규격</small><strong>DIN EN 60751</strong></div>
+          <div class="rtd-hi"><small>온도 범위</small><strong>-200 ~ +600°C</strong></div>
+        </div>
+        <div class="table-scroll">
+          <table class="spec-tbl">
+            <thead>
+              <tr><th>항목</th><th>사양 (PT100Ω 기준)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>온도계수 (TCR)</td><td>3850 ppm/K</td></tr>
+              <tr><td>크기 / 저항값</td><td>5.0 × 2.0 × 1.3 mm (L×W×H) · 0°C 기준 100Ω</td></tr>
+              <tr><td>자기발열 (at 0°C)</td><td>물(0m/s) △Tw = 1.3 mK · 공기(0m/s) △Tw = 14 mK</td></tr>
+              <tr><td>반응시간</td><td>물(0.4m/s): T0.5=0.25s / T0.63=0.3s / T0.9=0.75s<br>공기(1m/s): T0.5=6s / T0.63=8.5s / T0.9=18s</td></tr>
+              <tr><td>측정전류 / 리드선</td><td>1mA · 백금코팅 니켈 와이어 (Ø0.2mm, 길이 10mm)</td></tr>
+              <tr><td>장기 안정성</td><td>최대 드리프트: 600°C 1000시간 경과 시 0.03% 미만</td></tr>
+              <tr><td>허용오차 등급</td><td>Class B: ±(0.30 + 0.005×|t|) (-200 ~ 850°C)<br>Class A: ±(0.15 + 0.002×|t|) (-90 ~ 300°C)<br>Class 1/3 (Y): ±(0.10 + 0.0017×|t|) (-50 ~ 150°C)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="tech-note">짧은 응답시간, 소형 사이즈, 뛰어난 장기 안정성, 진동·온도충격 저항성 및 낮은 자가발열 비율을 제공합니다.</p>
+      </div>
+
+      <!-- Thin-film RTD & Sheath -->
+      <div class="tech-panel" id="panel-rtd-thinfilm">
+        <div class="rtd-highlights">
+          <div class="rtd-hi"><small>일반용 · 6W</small><strong>-200 ~ +600°C</strong></div>
+          <div class="rtd-hi"><small>고온용 · 8W</small><strong>-200 ~ +850°C</strong></div>
+          <div class="rtd-hi"><small>초고온용 · 10W</small><strong>-70 ~ +1000°C</strong></div>
+          <div class="rtd-hi"><small>장기 안정성</small><strong>0.03% 미만</strong></div>
+        </div>
+        <div class="table-scroll">
+          <table class="spec-tbl">
+            <thead>
+              <tr><th>항목</th><th>내용</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>박막형 RTD 특징</td><td>반응 속도가 빠르고 크기가 작으며 장기간 안정적입니다. 진동과 온도충격에 강하고 자가발열이 낮아 정보처리가 쉽습니다.</td></tr>
+              <tr><td>허용 전류</td><td>100Ω : 1mA / 500Ω : 0.5mA / 1000Ω : 0.3mA</td></tr>
+              <tr><td>안정성</td><td>6W(-200 ~ +600°C) 제품을 600°C에서 1,000시간 경과 후 저항값 변화 0.03% 미만</td></tr>
+              <tr><td>사용 온도</td><td>일반용 6W : -200 ~ +600°C<br>고온용 8W : -200 ~ +850°C<br>초고온용 10W : -70 ~ +1000°C</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3 class="tech-subhead">쉬스(보호관) 재질별 연속 사용 가능 온도</h3>
+        <div class="table-scroll">
+          <table class="spec-tbl">
+            <thead>
+              <tr><th>재질</th><th>SUS310</th><th>SUS316</th><th>SUS321</th><th>SUS347</th><th>SUS446</th><th>Inconel 600</th><th>Hastelloy X</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>연속 사용 가능 온도</td><td>1,150°C</td><td>925°C</td><td>870°C</td><td>870°C</td><td>1,100°C</td><td>1,150°C</td><td>1,150°C</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="tech-note">※ 실제 사용 온도는 보호관 직경·두께·설치 환경에 따라 달라질 수 있습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CUSTOM PROCESS -->
+  <section id="process" class="sec-white" style="border-top:1px solid var(--line-light);">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>온도센서 제작 흐름도</h2>
+        <p>의뢰부터 샘플 검증, 제품 양산까지 체계적인 6단계로 진행합니다.</p>
+      </div>
+      <div class="steps-6">
+        <div class="step">
+          <div class="step-num">STEP 01</div>
+          <h3>센서 제작<br>의뢰 착수</h3>
+          <p>도면, 사진, 수량 및 사용 환경을 접수합니다.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">STEP 02</div>
+          <h3>고객 요구사항<br>분석</h3>
+          <p>온도 대역·보호관·체결 조건을 검토합니다.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">STEP 03</div>
+          <h3>맞춤 방향<br>제안</h3>
+          <p>설비에 최적화된 소자·구조·재질을 제안합니다.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">STEP 04</div>
+          <h3>Sample<br>제작</h3>
+          <p>사양에 맞춘 샘플 센서를 제작합니다.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">STEP 05</div>
+          <h3>Sample 확인·<br>수정 반영</h3>
+          <p>현장 적용 테스트 후 수정사항을 반영합니다.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">STEP 06</div>
+          <h3>제품<br>양산</h3>
+          <p>최종 확정 사양으로 안정적인 양산 납품을 진행합니다.</p>
+        </div>
+      </div>
+      <div class="cert-bar">✓ 업체 요구 시 제품 성적서 발행 가능 (Sample 확인 및 양산 단계)</div>
+
+      <div class="spec-box">
+        <strong>견적·도면 제작 문의 사양 체크리스트</strong>
+        <div class="spec-list">
+          <div class="spec-item"><b>1. INPUT</b>K / J / E / T / B / R / S · PT100 / PT500 / PT1000 / PT10000</div>
+          <div class="spec-item"><b>2. CLASS</b>Class A / Class B / 기타 등급</div>
+          <div class="spec-item"><b>3. SHEATH MATERIAL</b>SUS304 / SUS316 / Inconel / 기타</div>
+          <div class="spec-item"><b>4. ELEMENT PAIR</b>Single / Double / Triple / 기타</div>
+          <div class="spec-item"><b>5. ELEMENT DIAMETER</b>0.125 / 0.25 / 0.32 / 0.5 / 0.65 / 1.0 mmØ</div>
+          <div class="spec-item"><b>6. OUT DIAMETER</b>1.0 / 1.6 / 2.3 / 3.2 / 4.8 / 6.4 / 8.0 mmØ</div>
+          <div class="spec-item"><b>7. TIP SHAPE</b>Ground / Unground / Exposed / 기타</div>
+          <div class="spec-item"><b>8. LENGTH</b>L1~L4, Leadwire 길이, 곡률 R1 (mm)</div>
+          <div class="spec-item"><b>9. LINING</b>Teflon Lining / Coating / PVC / 기타</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="sec-dark">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>문의 및 회사 정보</h2>
+        <p>산업용 온도센서 신규 제작, 대체품 검토, 소량·양산 견적 모두 편하게 문의해 주세요.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="contact-logo"><img src="img/logo.png" alt="씨에스테크 CSTech 로고"></div>
+          <dl>
+            <div class="contact-row"><dt>상호</dt><dd>CSTECH (씨에스테크)</dd></div>
+            <div class="contact-row"><dt>설립</dt><dd>2014년</dd></div>
+            <div class="contact-row"><dt>업종</dt><dd>제조업 (온도센서 및 계측기기)</dd></div>
+            <div class="contact-row"><dt>주소</dt><dd>경기도 화성시 팔탄면</dd></div>
+            <div class="contact-row"><dt>TEL</dt><dd><a href="tel:031-366-2410">031-366-2410</a></dd></div>
+            <div class="contact-row"><dt>FAX</dt><dd>031-366-2417</dd></div>
+            <div class="contact-row"><dt>E-mail</dt><dd>cstcky@gmail.com</dd></div>
+          </dl>
+        </div>
+        <div>
+          <div class="channel-links">
+            <a class="ch-btn" href="https://blog.naver.com/nike801118">
+              <div>네이버 블로그<span>상세 제품 소개</span></div>
+              <span>↗</span>
+            </a>
+            <a class="ch-btn" href="https://www.youtube.com/@CS%ED%85%8C%ED%81%AC">
+              <div>유튜브 채널 CS테크<span>현장 적용 쇼츠</span></div>
+              <span>↗</span>
+            </a>
+          </div>
+          <div class="tel-box">
+            <strong>빠른 제작·견적 상담</strong><br>
+            사용 중인 센서 사진 한 장이나 간단한 치수만 보내 주셔도 확인 후 안내해 드립니다. (이메일: cstcky@gmail.com)<br>
+            <a href="tel:031-366-2410">전화 바로 연결 · 031-366-2410</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    © CSTECH (씨에스테크) · 경기도 화성시 팔탄면 · TEL 031-366-2410 · FAX 031-366-2417 · cstcky@gmail.com
+  </div>
+</footer>
+
+<!-- PRODUCT DETAIL MODAL -->
+<div class="modal-bg" id="modalBg" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <img id="modalImg" src="" alt="">
+    <div class="modal-body">
+      <div class="prod-cat" id="modalCat"></div>
+      <h3 id="modalTitle"></h3>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-spec" id="modalSpec"></div>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" id="modalClose" type="button">닫기</button>
+        <a class="btn btn-primary" href="tel:031-366-2410">전화 문의</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ================= i18n: KO / EN ================= */
+const PRODUCTS = [
+  {
+    "id": "01",
+    "cat": "thermocouple",
+    "catLabel": "K-TYPE 열전대",
+    "title": "K-TYPE 유리섬유 보상도선 · 스프링 니플 쉬스",
+    "sub": "Ø6.4 / PT 1/8 · 고온 건조로·열처리",
+    "img": "img/p01-k-fiberglass.jpg",
+    "desc": "내열성이 뛰어난 유리섬유 보상도선과 코일 스프링 꺾임 방지 구조가 결합된 쉬스 열전대입니다.",
+    "spec": [
+      "보호관·체결: Ø6.4 / PT 1/8 니플 (맞춤 변경 가능)",
+      "배선: 유리섬유 보상도선 + 코일 스프링",
+      "주요 적용: 건조로, 열처리로, 가열 챔버, 산업용 히터"
+    ],
+    "en": {
+      "catLabel": "K-TYPE Thermocouple",
+      "title": "K-TYPE Fiberglass Compensating Cable · Spring Nipple Sheath",
+      "sub": "Ø6.4 / PT 1/8 · High-temp dryers & heat treatment",
+      "desc": "A sheath thermocouple combining heat-resistant fiberglass compensating cable with a coil spring strain-relief structure.",
+      "spec": [
+        "Protection tube / mounting: Ø6.4 / PT 1/8 nipple (customizable)",
+        "Wiring: fiberglass compensating cable + coil spring",
+        "Main applications: dryers, heat-treatment furnaces, heating chambers, industrial heaters"
+      ]
+    }
+  },
+  {
+    "id": "02",
+    "cat": "head",
+    "catLabel": "헤드형 보호관",
+    "title": "산업용 헤드형 보호관 온도센서 (플랜지·니플)",
+    "sub": "방수 알루미늄 헤드 · 배관·반응기",
+    "img": "img/p02-head-flange.jpg",
+    "desc": "체인 캡이 달린 방수 알루미늄 단자헤드와 후육 플랜지 또는 니플 체결을 선택할 수 있는 공정용 센서입니다.",
+    "spec": [
+      "소자: K타입 / PT100 등 현장 맞춤",
+      "체결: 플랜지(4볼트 등) / 니플",
+      "주요 적용: 화학·식품 반응기, 보일러, 배관 라인"
+    ],
+    "en": {
+      "catLabel": "Head-Type Protection Tube",
+      "title": "Industrial Head-Type Protection Tube Temperature Sensor (Flange · Nipple)",
+      "sub": "Waterproof aluminum head · Piping & reactors",
+      "desc": "A process temperature sensor with a chain-capped waterproof aluminum terminal head and a choice of heavy-duty flange or nipple mounting.",
+      "spec": [
+        "Element: Type K / PT100 or others, customized to site",
+        "Mounting: flange (e.g., 4-bolt) / nipple",
+        "Main applications: chemical & food reactors, boilers, process piping lines"
+      ]
+    }
+  },
+  {
+    "id": "03",
+    "cat": "rtd",
+    "catLabel": "PT100Ω · SUS 편조 실드선",
+    "title": "M10 스프링 나사산 · SUS 편조 실드선 쉬스",
+    "sub": "PT100Ω · M10 체결 · 사출기·압출기·히터 블록",
+    "img": "img/p03-sus-spring.jpg",
+    "desc": "마찰과 진동이 잦은 설비에서도 외피 손상을 줄여 주는 PT100Ω SUS 편조 실드선과 M10 스프링 나사산 타입입니다.",
+    "spec": [
+      "소자: PT100Ω 측온저항체",
+      "체결: M10 나사산 (M6/M8/PT 1/8 변경 가능)",
+      "보호 구조: 코일 스프링 + SUS 편조 실드선",
+      "주요 적용: 사출성형기, 압출기 노즐, 히터 블록"
+    ],
+    "en": {
+      "catLabel": "PT100Ω · SUS Braided Shield Cable",
+      "title": "M10 Spring Thread · SUS Braided Shield Cable Sheath",
+      "sub": "PT100Ω · M10 mounting · Injection molding & extruders · Heater blocks",
+      "desc": "A PT100Ω RTD sensor with a stainless-steel (SUS) braided shield cable and M10 spring thread that reduce jacket damage even in equipment with frequent friction and vibration.",
+      "spec": [
+        "Element: PT100Ω RTD",
+        "Mounting: M10 thread (M6 / M8 / PT 1/8 available)",
+        "Protection: coil spring + SUS braided shield cable",
+        "Main applications: injection molding machines, extruder nozzles, heater blocks"
+      ]
+    }
+  },
+  {
+    "id": "04",
+    "cat": "thermocouple",
+    "catLabel": "L자형 엘보",
+    "title": "L자형(ㄱ자) 엘보 니플 쉬스 온도센서",
+    "sub": "협소 공간 배선 전환 · 금형·설비",
+    "img": "img/p04-l-elbow.jpg",
+    "desc": "설비 후면 여유 공간이 부족한 곳에서 배선 간섭을 피할 수 있도록 ㄱ자 엘보 형태로 설계된 센서입니다.",
+    "spec": [
+      "형상: ㄱ자 엘보 + 나사산 니플 체결",
+      "특징: 배선 꺾임 및 공간 간섭 최소화",
+      "주요 적용: 협소 설비 내부, 금형, 열판, 포장기"
+    ],
+    "en": {
+      "catLabel": "L-Shaped Elbow",
+      "title": "L-Shaped Elbow Nipple Sheath Temperature Sensor",
+      "sub": "Wiring turn in tight spaces · Molds & equipment",
+      "desc": "Designed with a 90° elbow so wiring avoids interference where space behind equipment is tight.",
+      "spec": [
+        "Shape: 90° elbow + threaded nipple mounting",
+        "Feature: minimizes cable bending stress and spatial interference",
+        "Main applications: tight equipment interiors, molds, hot plates, packaging machines"
+      ]
+    }
+  },
+  {
+    "id": "05",
+    "cat": "rtd",
+    "catLabel": "PT100Ω · 볼트형 미니",
+    "title": "볼트형(육각) 미니 SUS 편조 온도센서",
+    "sub": "PT100Ω · 표면·하부 탭 체결 · 모터·감속기",
+    "img": "img/p05-bolt-mini.jpg",
+    "desc": "육각 볼트 일체형으로 좁은 장착부에도 빠르고 견고하게 체결할 수 있는 PT100Ω 소형 센서입니다.",
+    "spec": [
+      "소자: PT100Ω 측온저항체",
+      "체결: 육각 볼트 나사형",
+      "배선: SUS 편조 실드선",
+      "주요 적용: 모터·감속기 하우징, 소형 히터 블록"
+    ],
+    "en": {
+      "catLabel": "PT100Ω · Bolt-Type Mini",
+      "title": "Bolt-Type (Hex) Mini SUS Braided Temperature Sensor",
+      "sub": "PT100Ω · Surface & lower tap mounting · Motors & gearboxes",
+      "desc": "A compact PT100Ω RTD sensor with an integrated hex bolt that mounts quickly and firmly even in narrow installation areas.",
+      "spec": [
+        "Element: PT100Ω RTD",
+        "Mounting: hex bolt thread",
+        "Wiring: SUS braided shield cable",
+        "Main applications: motor and gearbox housings, small heater blocks"
+      ]
+    }
+  },
+  {
+    "id": "06",
+    "cat": "thermocouple",
+    "catLabel": "K-TYPE 커넥터",
+    "title": "K-TYPE 노란색 미니 커넥터 일체형 쉬스",
+    "sub": "원터치 탈부착 · 시험 챔버·연구실",
+    "img": "img/p06-k-mini.jpg",
+    "desc": "계측기나 연장선에 간편하게 탈부착할 수 있는 K타입 표준 노란색 미니 커넥터 일체형입니다.",
+    "spec": [
+      "커넥터: K타입 미니 수커넥터(노란색)",
+      "특징: 빠른 교체 및 휴대 계측 용이",
+      "주요 적용: 온도 시험 챔버, 연구실, 품질 검사"
+    ],
+    "en": {
+      "catLabel": "K-TYPE Connector",
+      "title": "K-TYPE Yellow Mini-Connector Integrated Sheath",
+      "sub": "Quick connect/disconnect · Test chambers & labs",
+      "desc": "Integrated with a standard yellow Type K mini connector for easy connection to instruments or extension leads.",
+      "spec": [
+        "Connector: Type K mini male connector (yellow)",
+        "Features: quick replacement and easy portable measurement",
+        "Main applications: temperature test chambers, laboratories, quality inspection"
+      ]
+    }
+  },
+  {
+    "id": "07",
+    "cat": "rtd",
+    "catLabel": "PT100 3선식",
+    "title": "PT100 3선식 사각 블록형 표면 부착 센서",
+    "sub": "평판 밀착 계측 · 열접착·히팅 플레이트",
+    "img": "img/p07-pt100-block.jpg",
+    "desc": "평평한 금속 표면에 나사로 밀착 고정해 표면 온도를 정밀 측정하는 사각 블록형 PT100 센서입니다.",
+    "spec": [
+      "결선: PT100 3선식 (레드 1선 · 화이트 2선)",
+      "보호: 코일 스프링 + SUS 편조 실드선",
+      "주요 적용: 자동 포장 라인 히팅 플레이트, 열판"
+    ],
+    "en": {
+      "catLabel": "PT100 3-Wire",
+      "title": "PT100 3-Wire Rectangular Block Surface-Mount Sensor",
+      "sub": "Flat-surface contact measurement · Heat sealing & heating plates",
+      "desc": "A rectangular block PT100 sensor screwed tightly onto a flat metal surface for precise surface temperature measurement.",
+      "spec": [
+        "Wiring: PT100 3-wire (1 Red · 2 White)",
+        "Protection: coil spring + SUS braided shield cable",
+        "Main applications: heating plates on automatic packaging lines, hot plates"
+      ]
+    }
+  },
+  {
+    "id": "08",
+    "cat": "rtd",
+    "catLabel": "PT100 3선식",
+    "title": "PT100 3선식 절연 프로브 온도센서",
+    "sub": "SUS 실드선 · 냉동·공조·칠러 배관",
+    "img": "img/p08-pt100-probe.jpg",
+    "desc": "안정적인 전기 절연 구조와 스테인리스 실드선으로 노이즈를 줄인 정밀 PT100 프로브입니다.",
+    "spec": [
+      "결선: PT100 3선식 (레드 1선 · 화이트 2선)",
+      "배선: SUS 편조 실드선 + Y단자",
+      "주요 적용: 냉동·공조(HVAC), 칠러 냉각수 배관"
+    ],
+    "en": {
+      "catLabel": "PT100 3-Wire",
+      "title": "PT100 3-Wire Insulated Probe Temperature Sensor",
+      "sub": "SUS shielded cable · Refrigeration, HVAC & chiller piping",
+      "desc": "A precision PT100 probe with reliable electrical insulation and a stainless steel shielded cable to reduce noise.",
+      "spec": [
+        "Wiring: PT100 3-wire (1 Red · 2 White)",
+        "Cable: SUS braided shield cable + Y terminal",
+        "Main applications: refrigeration & HVAC, chiller cooling water piping"
+      ]
+    }
+  },
+  {
+    "id": "09",
+    "cat": "rtd",
+    "catLabel": "PT100 3선식",
+    "title": "PT100 3선식 소형 캡슐형 테프론 와이어",
+    "sub": "내화학·내수 테프론 피복 · 정밀 분석",
+    "img": "img/p09-pt100-capsule.jpg",
+    "desc": "소형 캡슐과 유연한 테프론 리드선으로 협소하고 청결한 환경에 적합한 정밀 온도센서입니다.",
+    "spec": [
+      "결선: PT100 3선식 (레드 1선 · 화이트 2선)",
+      "피복: 테프론(PTFE) 내열·내화학 와이어",
+      "주요 적용: 바이오·정밀 분석 장비, 항온 블록"
+    ],
+    "en": {
+      "catLabel": "PT100 3-Wire",
+      "title": "PT100 3-Wire Compact Capsule Type Teflon Wire",
+      "sub": "Chemical & moisture resistant Teflon jacket · Precision analysis",
+      "desc": "A precision temperature sensor with a compact capsule and flexible Teflon lead wire, suited to cramped, clean environments.",
+      "spec": [
+        "Wiring: PT100 3-wire (1 Red · 2 White)",
+        "Jacket: Teflon (PTFE) heat- and chemical-resistant wire",
+        "Main applications: bio & precision analytical instruments, constant-temperature blocks"
+      ]
+    }
+  },
+  {
+    "id": "13",
+    "cat": "rtd",
+    "catLabel": "RTD 실리콘 보호관",
+    "title": "RTD 실리콘 보호관 온도센서 (PT100Ω)",
+    "sub": "4.8Ø-300L · -200 ~ 600°C",
+    "img": "img/p13-rtd-silicone.jpg",
+    "desc": "실리콘 보호관 외관과 PT100Ω 소자를 적용한 측온저항체 센서로, 폭넓은 온도 영역에서 안정적인 계측이 가능합니다.",
+    "spec": [
+      "Type / 소자: RTD · PT100Ω",
+      "규격: 4.8Ø - 300L (맞춤 변경 가능)",
+      "외관 / 온도: 실리콘 보호관 · -200 ~ 600°C"
+    ],
+    "en": {
+      "catLabel": "RTD Silicone Protection Tube",
+      "title": "RTD Silicone Protection Tube Temperature Sensor (PT100Ω)",
+      "sub": "4.8Ø-300L · -200 ~ 600°C",
+      "desc": "An RTD sensor with a silicone protection tube and PT100Ω element for stable measurement across a wide temperature range.",
+      "spec": [
+        "Type / Element: RTD · PT100Ω",
+        "Dimensions: 4.8Ø - 300L (customizable)",
+        "Sheath / Temp.: silicone protection tube · -200 ~ 600°C"
+      ]
+    }
+  },
+  {
+    "id": "14",
+    "cat": "rtd",
+    "catLabel": "M10 나사산형",
+    "title": "M10 나사산 장착형 쉬스 프로브 온도센서",
+    "sub": "육각 너트 일체형 · 히터 블록·배관·설비",
+    "img": "img/p14-m10-probe.jpg",
+    "desc": "육각 나사산 너트와 스테인리스 쉬스를 일체로 가공한 장착형 프로브입니다. K타입 열전대 또는 PT100 소자를 요청 사양에 맞춰 적용합니다.",
+    "spec": [
+      "소자: K · J · T 열전대 / PT100 등 현장 맞춤",
+      "체결: M10 나사산 (육각 너트 일체형)",
+      "주요 적용: 압출기·사출기 히터 블록, 배관, 설비 하우징"
+    ],
+    "en": {
+      "catLabel": "M10 Thread Type",
+      "title": "M10 Thread-Mounted Sheath Probe Temperature Sensor",
+      "sub": "Integrated hex nut · Heater blocks, piping & equipment",
+      "desc": "A mountable probe with an integrated hex threaded nut and stainless steel sheath. Type K thermocouple or PT100 elements are fitted to your specification.",
+      "spec": [
+        "Element: K · J · T thermocouple / PT100 etc., customized to site",
+        "Mounting: M10 thread (integrated hex nut)",
+        "Main applications: extruder & injection molding heater blocks, piping, equipment housings"
+      ]
+    }
+  },
+  {
+    "id": "15",
+    "cat": "rtd",
+    "catLabel": "RTD 실리콘 케이블",
+    "title": "RTD(PT100) 실리콘 케이블형 프로브",
+    "sub": "브레이드 실드 리드 · 적·청 페룰 단자",
+    "img": "img/p15-rtd-braid.jpg",
+    "desc": "스테인리스 쉬스 프로브에 편조 실드 리드선을 연결해 노이즈와 외부 충격으로부터 배선을 보호하는 RTD 센서입니다.",
+    "spec": [
+      "소자: RTD · PT100 (PT500 / PT1000 맞춤)",
+      "리드선: 브레이드 실드 케이블 · 적·청 색상 페룰 단자",
+      "주요 적용: 반응기, 항온 장치, 분석 장비, 자동화 설비"
+    ],
+    "en": {
+      "catLabel": "RTD Silicone Cable",
+      "title": "RTD (PT100) Silicone Cable Probe",
+      "sub": "Braided shield lead · Red/blue ferrule terminals",
+      "desc": "An RTD sensor with a braided shielded lead wire on a stainless steel sheath probe, protecting the wiring from noise and external impact.",
+      "spec": [
+        "Element: RTD · PT100 (PT500 / PT1000 available)",
+        "Lead wire: braided shield cable · red/blue ferrule terminals",
+        "Main applications: reactors, constant-temperature units, analytical instruments, automation equipment"
+      ]
+    }
+  },
+  {
+    "id": "10",
+    "cat": "head",
+    "catLabel": "B-TYPE 초고온",
+    "title": "B-TYPE 세라믹 보호관 헤드형 열전대",
+    "sub": "초고온 전기로·소결로·열처리로",
+    "img": "img/p10-b-ceramic.jpg",
+    "desc": "고온 산화에 강한 세라믹 보호관과 단자헤드 조합으로 초고온 공정에 대응하는 B타입 열전대입니다.",
+    "spec": [
+      "소자: B-TYPE (고온 공정 맞춤)",
+      "보호관: 고순도 세라믹",
+      "주요 적용: 전기로, 소결로, 도자기·유리 용해 설비"
+    ],
+    "en": {
+      "catLabel": "B-TYPE Ultra-High-Temp",
+      "title": "B-TYPE Ceramic Protection Tube Head-Type Thermocouple",
+      "sub": "Ultra-high-temp electric, sintering & heat-treatment furnaces",
+      "desc": "A Type B thermocouple combining a ceramic protection tube, resistant to high-temperature oxidation, with a terminal head for ultra-high-temperature processes.",
+      "spec": [
+        "Element: B-TYPE (customized for high-temperature processes)",
+        "Protection tube: high-purity ceramic",
+        "Main applications: electric furnaces, sintering furnaces, ceramic & glass melting equipment"
+      ]
+    }
+  },
+  {
+    "id": "11",
+    "cat": "head",
+    "catLabel": "K-TYPE 다점식",
+    "title": "K-TYPE 다점식(멀티포인트) 온도센서",
+    "sub": "구간별 동시 온도 분포 측정",
+    "img": "img/p11-k-multipoint.jpg",
+    "desc": "하나의 조립체에서 여러 위치의 온도를 동시에 측정해 구간별 온도 편차를 확인하는 특수 센서입니다.",
+    "spec": [
+      "소자: K-TYPE 멀티포인트 구성",
+      "특징: 포인트 수·간격 고객 도면 맞춤",
+      "주요 적용: 대형 반응기, 건조 설비, 온도 분포 시험"
+    ],
+    "en": {
+      "catLabel": "K-TYPE Multi-Point",
+      "title": "K-TYPE Multi-Point Temperature Sensor",
+      "sub": "Simultaneous temperature-profile measurement by zone",
+      "desc": "A specialized sensor that measures temperatures at several positions from a single assembly to check the temperature profile across zones.",
+      "spec": [
+        "Element: K-TYPE multi-point configuration",
+        "Features: number of points and spacing made to customer drawings",
+        "Main applications: large reactors, drying equipment, temperature distribution testing"
+      ]
+    }
+  },
+  {
+    "id": "12",
+    "cat": "thermocouple",
+    "catLabel": "T-TYPE 클램프",
+    "title": "T-TYPE 클램프 고정형 온도센서",
+    "sub": "배관·탱크 비파괴 표면 고정",
+    "img": "img/p12-t-clamp.jpg",
+    "desc": "배관이나 원통형 설비를 뚫지 않고 클램프로 간편하게 고정해 온도를 재는 T타입 센서입니다.",
+    "spec": [
+      "소자: T-TYPE (저온·정밀 영역 강점)",
+      "고정: 클램프 밴드 방식",
+      "주요 적용: 식품·제약 배관, 냉동 설비, 실험 라인"
+    ],
+    "en": {
+      "catLabel": "T-TYPE Clamp",
+      "title": "T-TYPE Clamp-On Temperature Sensor",
+      "sub": "Non-invasive surface mounting on pipes & tanks",
+      "desc": "A Type T sensor that clamps easily onto pipes or cylindrical equipment to measure temperature without drilling into them.",
+      "spec": [
+        "Element: T-TYPE (strong in low-temperature, high-precision ranges)",
+        "Mounting: clamp band type",
+        "Main applications: food & pharmaceutical piping, refrigeration equipment, test lines"
+      ]
+    }
+  },
+  {
+    "id": "16",
+    "cat": "head",
+    "catLabel": "PT100 트랜스미터 헤드형",
+    "title": "PT100 트랜스미터 일체형 헤드형 온도센서",
+    "sub": "트랜스미터 내장 · 4볼트 스테인리스 플랜지",
+    "img": "img/p19-pt100-transmitter.jpg",
+    "desc": "체인 캡 알루미늄 단자헤드 안에 PT100Ω 트랜스미터 모듈을 내장한 헤드형 온도센서입니다. 헤드 아래 4볼트 스테인리스 플랜지와 보호관 프로브로 배관·반응기에 견고하게 체결합니다.",
+    "spec": [
+      "소자 / 출력: PT100Ω + 트랜스미터 내장 (4~20mA, 0~200℃ 등 현장 설정)",
+      "헤드: 알루미늄 단자헤드 (체인 캡·적색 O링, 내부 단자블록)",
+      "체결: 4볼트 스테인리스 플랜지 + 보호관 프로브",
+      "주요 적용: 화학·식품 반응기, 배관 라인, 저장 탱크"
+    ],
+    "en": {
+      "catLabel": "PT100 Transmitter Head-Type",
+      "title": "PT100 Transmitter-Integrated Head-Type Temperature Sensor",
+      "sub": "Built-in transmitter · 4-bolt stainless flange",
+      "desc": "A head-type temperature sensor with a PT100Ω transmitter module built into the chain-capped aluminum terminal head, mounted through a 4-bolt stainless steel flange and protection tube probe for piping and reactors.",
+      "spec": [
+        "Element / Output: PT100Ω + integrated transmitter (4–20 mA, e.g., 0–200°C set to site)",
+        "Head: aluminum terminal head (chain cap, red O-ring, internal terminal block)",
+        "Mounting: 4-bolt stainless steel flange + protection tube probe",
+        "Main applications: chemical & food reactors, process piping lines, storage tanks"
+      ]
+    }
+  },
+  {
+    "id": "17",
+    "cat": "thermocouple",
+    "catLabel": "M5 K-TYPE 보상도선",
+    "title": "M5 K-TYPE 보상도선 타입 (오메가 커넥터 암수 세트)",
+    "sub": "M5 SUS 단자 · SMP-KM/SMP-KF 암수 세트",
+    "img": "img/p20-m5-ktype-wire.jpg",
+    "desc": "K-TYPE 유리섬유 편조 보상도선 양 끝에 열점용 M5 SUS 단자와 오메가 미니 커넥터(SMP-KM/SMP-KF) 암수 세트를 구성한 연장선 타입 센서입니다.",
+    "spec": [
+      "소자 / 배선: K-TYPE 보상도선 (백색·청색 점선 무늬 유리섬유 편조)",
+      "열점: M5 SUS 단자 (백색 수축튜브 마감)",
+      "연결: 오메가 미니 커넥터 SMP-KM / SMP-KF 암수 세트 포함",
+      "주요 적용: M5 체결부 표면 온도 측정, 계측기 연장"
+    ],
+    "en": {
+      "catLabel": "M5 K-TYPE Compensating Wire",
+      "title": "M5 K-TYPE Compensating Wire Type (Omega Connector Male/Female Set)",
+      "sub": "M5 stainless lug · SMP-KM/SMP-KF male & female set",
+      "desc": "An extension-type sensor made of K-TYPE fiberglass braided compensating wire with M5 stainless lug terminals at the hot junction and a male/female OMEGA mini connector set (SMP-KM/SMP-KF).",
+      "spec": [
+        "Element / Wiring: K-TYPE compensating wire (white fiberglass braid with blue dotted markings)",
+        "Hot junction: M5 stainless lug terminals (white heat-shrink finish)",
+        "Connection: OMEGA mini connectors SMP-KM / SMP-KF, male & female set included",
+        "Main applications: surface temperature at M5 mounting points, instrument extension"
+      ]
+    }
+  },
+  {
+    "id": "18",
+    "cat": "rtd",
+    "catLabel": "PT100 M10 신주 나사",
+    "title": "PT100 M10 신주 나사 + 고온 글라스 보상도선",
+    "sub": "450℃ 고온용 · 신주(황동) M10 체결",
+    "img": "img/p21-pt100-m10-brass.jpg",
+    "desc": "신주(황동)로 가공한 M10 수나사 육각부 안에 PT100Ω A-class 소자를 내장하고, 450℃까지 견디는 글라스(유리섬유) 편조 보상도선을 연결한 고온용 RTD 센서입니다.",
+    "spec": [
+      "소자: PT100Ω A-class (신주 육각 나사부 내장)",
+      "체결: 신주(황동) M10 수나사",
+      "리드선: 450℃ 고온용 글라스(유리섬유) 편조 보상도선",
+      "주요 적용: 사출기·압출기 히터 블록, 고온 배관, 열판"
+    ],
+    "en": {
+      "catLabel": "PT100 M10 Brass Thread",
+      "title": "PT100 M10 Brass Thread + High-Temp Glass Compensating Cable",
+      "sub": "Up to 450°C · brass M10 mounting",
+      "desc": "A high-temperature RTD sensor with a PT100Ω Class A element inside a brass M10 male-thread hex body and a glass (fiberglass) braided compensating cable rated up to 450°C.",
+      "spec": [
+        "Element: PT100Ω Class A (built into the brass hex thread body)",
+        "Mounting: brass M10 male thread",
+        "Lead wire: 450°C high-temp glass (fiberglass) braided compensating cable",
+        "Main applications: injection molding & extruder heater blocks, high-temp piping, hot plates"
+      ]
+    }
+  },
+  {
+    "id": "19",
+    "cat": "thermocouple",
+    "catLabel": "K-TYPE 고온 수축튜브",
+    "title": "K-TYPE 3.2Φ 쉬스 + PSC 동편조 보상도선 (고온용 수축튜브 마감)",
+    "sub": "200~300℃ 수축튜브 · 나사·스프링 없는 일체 마감",
+    "img": "img/p22-ktype-heatshrink.jpg",
+    "desc": "K-TYPE 3.2파이 쉬스와 PSC 동편조 보상도선을 연결하고, 슬리브부터 보상도선까지 고온에 노출되는 부위를 고온용 수축튜브(200~300℃)로 마감한 센서입니다.",
+    "spec": [
+      "소자 / 규격: K-TYPE · 3.2Φ 쉬스",
+      "배선: PSC 동편조 보상도선",
+      "마감: 고온용 수축튜브 (200~300℃)",
+      "주요 적용: 고온 히터 주변, 건조 설비, 노출 배선 구간"
+    ],
+    "en": {
+      "catLabel": "K-TYPE High-Temp Heat-Shrink",
+      "title": "K-TYPE 3.2Φ Sheath + PSC Copper Braid Compensating Cable (High-Temp Heat-Shrink Finish)",
+      "sub": "200–300°C heat-shrink · seamless finish, no thread or spring",
+      "desc": "A K-TYPE 3.2 mm sheath sensor joined to a PSC copper-braid compensating cable, with every section exposed to high temperature finished in high-temp heat-shrink tubing (200–300°C).",
+      "spec": [
+        "Element / Size: K-TYPE · 3.2Φ sheath",
+        "Wiring: PSC copper-braid compensating cable",
+        "Finish: high-temp heat-shrink tubing (200–300°C)",
+        "Main applications: around high-temp heaters, drying equipment, exposed wiring sections"
+      ]
+    }
+  },
+  {
+    "id": "20",
+    "cat": "rtd",
+    "catLabel": "PT1000 저온용",
+    "title": "PT1000Ω 저온용 실리콘/테프론 와이어 센서",
+    "sub": "실리콘 -60℃ / 테프론 -200℃ · 초소형 SUS 프로브",
+    "img": "img/p23-pt1000-lowtemp.jpg",
+    "desc": "PT1000Ω 측온저항체와 초소형 스테인리스 프로브에 저온용 실리콘(-60℃) 또는 테프론(-200℃) 와이어를 적용한 저온 측정용 센서입니다.",
+    "spec": [
+      "소자: PT1000Ω 측온저항체 (저온용)",
+      "와이어: 실리콘(-60℃) / 테프론(-200℃) 선택",
+      "특징: 초소형 SUS 프로브 · 백색 와이어 CSTech PT1000Ω 인쇄",
+      "주요 적용: 냉동·저온 챔버, 냉각 설비, 저온 시험"
+    ],
+    "en": {
+      "catLabel": "PT1000 Low-Temp",
+      "title": "PT1000Ω Low-Temperature Silicone / Teflon Wire Sensor",
+      "sub": "Silicone -60°C / Teflon -200°C · compact SUS probe",
+      "desc": "A low-temperature sensor combining a PT1000Ω RTD element and compact stainless steel probe with low-temp silicone (-60°C) or Teflon (-200°C) lead wire.",
+      "spec": [
+        "Element: PT1000Ω RTD (low-temperature type)",
+        "Wire: silicone (-60°C) / Teflon (-200°C) options",
+        "Features: compact SUS probe · white wire printed CSTech PT1000Ω",
+        "Main applications: refrigeration and low-temp chambers, cooling equipment, low-temperature testing"
+      ]
+    }
+  },
+  {
+    "id": "21",
+    "cat": "rtd",
+    "catLabel": "RTD Double 이중소자",
+    "title": "RTD PT100Ω Double 이중소자 쉬스 센서",
+    "sub": "4.8Φ SUS304 · 레이저 용접 · 리드 2세트",
+    "img": "img/p24-rtd-double.jpg",
+    "desc": "4.8Φ SUS304 파이프에 슬리브를 레이저 용접하고 PT100Ω 접점을 이중소자(Double)로 넣어 리드선 2세트가 나오는 RTD 센서입니다. 한 지점을 두 계통으로 동시에 계측할 수 있습니다.",
+    "spec": [
+      "소자: RTD PT100Ω Double (이중소자)",
+      "보호관: 4.8Φ SUS304 · 슬리브 레이저 용접",
+      "리드선: 2세트 (적·백 Y단자 6개)",
+      "주요 적용: 이중화 계측·제어, 반응기, 항온 설비"
+    ],
+    "en": {
+      "catLabel": "RTD Double Element",
+      "title": "RTD PT100Ω Double-Element Sheath Sensor",
+      "sub": "4.8Φ SUS304 · laser-welded · two lead sets",
+      "desc": "An RTD sensor with a 4.8Φ SUS304 tube laser-welded to the sleeve and a double PT100Ω element that brings out two sets of leads, allowing one point to be measured on two channels at once.",
+      "spec": [
+        "Element: RTD PT100Ω Double (dual element)",
+        "Protection tube: 4.8Φ SUS304 · laser-welded sleeve",
+        "Lead wires: 2 sets (six red/white Y-lug terminals)",
+        "Main applications: redundant measurement and control, reactors, constant-temperature equipment"
+      ]
+    }
+  },
+  {
+    "id": "22",
+    "cat": "thermocouple",
+    "catLabel": "K-TYPE 동편조 보상도선",
+    "title": "K-TYPE 동편조 쉴드 보상도선 (Y단자·O링단자)",
+    "sub": "최대 200℃ · 쉬스 없는 보상도선 단품",
+    "img": "img/p25-ktype-copper-braid-wire.jpg",
+    "desc": "K-TYPE 보상도선(백색·청색 점선 무늬)에 동편조 쉴드를 입히고 적·청 Y단자와 O링단자를 압착해 접점부를 고온용 수축튜브로 마감한 보상도선 단품입니다.",
+    "spec": [
+      "타입: K-TYPE 보상도선 + 동편조 쉴드",
+      "단자: 적·청 Y단자 + O링단자 (고온용 수축튜브 마감)",
+      "사용 온도: 최대 200℃ · 쉬스 없는 리드선 단품",
+      "주요 적용: 기존 열전대 연장·배선 교체, 계측기 연결"
+    ],
+    "en": {
+      "catLabel": "K-TYPE Copper Braid Shield",
+      "title": "K-TYPE Copper-Braid Shielded Compensating Cable (Y-Lug · Ring Terminal)",
+      "sub": "Up to 200°C · bare compensating cable, no sheath",
+      "desc": "A standalone K-TYPE compensating cable with a copper-braid shield (white with blue dotted markings), crimped red and blue Y-lugs plus a ring terminal, and high-temp heat-shrink over the joints.",
+      "spec": [
+        "Type: K-TYPE compensating cable + copper-braid shield",
+        "Terminals: red & blue Y-lugs + ring terminal (high-temp heat-shrink finish)",
+        "Operating temperature: up to 200°C · bare lead cable without sheath",
+        "Main applications: extending existing thermocouples, rewiring, connecting instruments"
+      ]
+    }
+  },
+  {
+    "id": "23",
+    "cat": "rtd",
+    "catLabel": "RTD PT100 커넥터 일체",
+    "title": "RTD PT100Ω Sheath 2Φ×100L 푸시풀 커넥터형",
+    "sub": "회색 케이블 · 금속 푸시풀 커넥터(LEMO 계열)",
+    "img": "img/p26-rtd-sheath-connector.jpg",
+    "desc": "2Φ×100L 스테인리스 슬리브에 회색 케이블과 금속 푸시풀 커넥터(LEMO 계열)를 일체로 구성해 빠르게 탈부착할 수 있는 RTD 센서입니다.",
+    "spec": [
+      "소자: RTD PT100Ω",
+      "규격: 2Φ × 100L 슬리브",
+      "연결: 회색 케이블 + 금속 푸시풀 커넥터 (LEMO 계열)",
+      "주요 적용: 계측기·설비 간 빠른 탈부착, 시험 장비"
+    ],
+    "en": {
+      "catLabel": "RTD PT100 Connector Type",
+      "title": "RTD PT100Ω Sheath 2Φ×100L with Push-Pull Connector",
+      "sub": "Gray cable · metal push-pull connector (LEMO type)",
+      "desc": "An RTD sensor integrating a 2Φ×100L stainless steel sheath, gray cable and metal push-pull connector (LEMO type) for fast connect and disconnect.",
+      "spec": [
+        "Element: RTD PT100Ω",
+        "Dimensions: 2Φ × 100L sheath",
+        "Connection: gray cable + metal push-pull connector (LEMO type)",
+        "Main applications: quick connect/disconnect between instruments and equipment, test rigs"
+      ]
+    }
+  },
+  {
+    "id": "24",
+    "cat": "thermocouple",
+    "catLabel": "SHEATH K-TYPE 기본형",
+    "title": "SHEATH K-TYPE 온도센서 (배럴 슬리브 일체형)",
+    "sub": "나사·스프링 없음 · 유리섬유 편조 보상도선",
+    "img": "img/p27-sheath-barrel.jpg",
+    "desc": "나사나 스프링 없이 쉬스와 보상도선 연결부를 원통형 배럴 슬리브로 마감한 기본형 K-TYPE 쉬스 센서입니다. 유리섬유 편조 보상도선이 일체로 연결됩니다.",
+    "spec": [
+      "소자 / 규격: K-TYPE 쉬스",
+      "연결부: 원통형 배럴 슬리브 일체 (나사·스프링 없음)",
+      "배선: 유리섬유 편조 보상도선",
+      "주요 적용: 기본형 쉬스 계측, 설비 내부·배관 온도"
+    ],
+    "en": {
+      "catLabel": "SHEATH K-TYPE Basic",
+      "title": "SHEATH K-TYPE Temperature Sensor (Integrated Barrel Sleeve)",
+      "sub": "No thread or spring · fiberglass braided compensating cable",
+      "desc": "A basic K-TYPE sheath sensor whose sheath-to-cable joint is finished with a cylindrical barrel sleeve instead of a thread or spring, with a fiberglass braided compensating cable integrated.",
+      "spec": [
+        "Element / Size: K-TYPE sheath",
+        "Joint: integrated cylindrical barrel sleeve (no thread, no spring)",
+        "Wiring: fiberglass braided compensating cable",
+        "Main applications: basic sheath measurement, equipment interiors and piping temperature"
+      ]
+    }
+  },
+  {
+    "id": "25",
+    "cat": "thermocouple",
+    "catLabel": "K-TYPE 400℃ 고온",
+    "title": "K-TYPE 400℃ 고온 글라스 보상도선 · 스프링 니플 쉬스",
+    "sub": "내외피 전부 글라스 처리 · 2핀 백색 커넥터",
+    "img": "img/p28-ktype-400c-glass.jpg",
+    "desc": "보상도선 내외피를 모두 글라스로 처리해 400℃까지 사용할 수 있는 고온용 스프링 니플 쉬스 센서입니다. 끝단에는 백색 2핀 커넥터(적·황 리드)가 연결됩니다.",
+    "spec": [
+      "소자: K-TYPE",
+      "보상도선: 내외피 글라스 처리 · 최대 400℃",
+      "체결 / 연결: 스프링 + 헥스 니플 · 백색 2핀 커넥터",
+      "주요 적용: 고온로, 열처리 설비, 노출 고온 구간"
+    ],
+    "en": {
+      "catLabel": "K-TYPE 400°C High-Temp",
+      "title": "K-TYPE 400°C High-Temp Glass Compensating Cable · Spring Nipple Sheath",
+      "sub": "All-glass inner and outer braid · white 2-pin connector",
+      "desc": "A high-temperature spring-nipple sheath sensor whose compensating cable is glass inside and out for use up to 400°C, terminated with a white 2-pin connector (red/yellow leads).",
+      "spec": [
+        "Element: K-TYPE",
+        "Compensating cable: glass inner and outer layers · up to 400°C",
+        "Mounting / Termination: spring + hex nipple · white 2-pin connector",
+        "Main applications: high-temperature furnaces, heat-treatment equipment, exposed high-temp sections"
+      ]
+    }
+  },
+  {
+    "id": "26",
+    "cat": "thermocouple",
+    "catLabel": "SHEATH K-TYPE 2.3Φ",
+    "title": "SHEATH K-TYPE 2.3Φ + PT 3/8 나사 니플 (스프링 없음)",
+    "sub": "레이저 용접 · 유리섬유 편조 보상도선",
+    "img": "img/p29-sheath-23-pt38.jpg",
+    "desc": "2.3파이 얇은 K-TYPE 쉬스에 PT 3/8 나사 니플을 레이저 용접한 센서입니다. 아르곤 용접이 어려운 타입이며, 스프링 없이 백색·청색 유리섬유 편조 보상도선이 연결됩니다.",
+    "spec": [
+      "소자 / 규격: K-TYPE · 2.3Φ 쉬스",
+      "체결: PT 3/8 나사 니플 레이저 용접 (스프링 없음)",
+      "배선: 백색·청색 유리섬유 편조 보상도선",
+      "주요 적용: 협소한 체결부, 배관·설비 내부"
+    ],
+    "en": {
+      "catLabel": "SHEATH K-TYPE 2.3Φ",
+      "title": "SHEATH K-TYPE 2.3Φ + PT 3/8 Threaded Nipple (No Spring)",
+      "sub": "Laser-welded · fiberglass braided compensating cable",
+      "desc": "A thin 2.3 mm K-TYPE sheath with a PT 3/8 threaded nipple laser-welded on — a type difficult to argon-weld — with a white/blue fiberglass braided compensating cable and no spring.",
+      "spec": [
+        "Element / Size: K-TYPE · 2.3Φ sheath",
+        "Mounting: PT 3/8 threaded nipple, laser-welded (no spring)",
+        "Wiring: white/blue fiberglass braided compensating cable",
+        "Main applications: tight mounting points, piping and equipment interiors"
+      ]
+    }
+  },
+  {
+    "id": "27",
+    "cat": "head",
+    "catLabel": "RTD 헤드형 4Φ",
+    "title": "RTD PT100Ω 4Φ 헤드타입 (플랜지 없음)",
+    "sub": "알루미늄 헤드 · 헥스 니플 직결 · 측면 케이블그랜드",
+    "img": "img/p30-rtd-head-4phi.jpg",
+    "desc": "체인 캡 알루미늄 헤드(적색 O링)에 4Φ 쉬스와 헥스 니플을 직결한 RTD PT100Ω 센서입니다. 플랜지 없이 니플로만 체결하며 측면 케이블그랜드로 케이블이 들어갑니다.",
+    "spec": [
+      "소자: RTD PT100Ω",
+      "헤드: 알루미늄 헤드 (체인 캡·적색 O링, 측면 케이블그랜드)",
+      "체결: 4Φ 쉬스 + 헥스 니플 직결 (플랜지 없음)",
+      "주요 적용: 배관·탱크·설비 벽면 온도 측정"
+    ],
+    "en": {
+      "catLabel": "RTD Head-Type 4Φ",
+      "title": "RTD PT100Ω 4Φ Head-Type (No Flange)",
+      "sub": "Aluminum head · direct hex nipple · side cable gland",
+      "desc": "An RTD PT100Ω sensor with a 4Φ sheath and hex nipple connected directly to a chain-capped aluminum head (red O-ring). It mounts by nipple only, without a flange, and the cable enters through a side cable gland.",
+      "spec": [
+        "Element: RTD PT100Ω",
+        "Head: aluminum head (chain cap, red O-ring, side cable gland)",
+        "Mounting: 4Φ sheath with direct hex nipple (no flange)",
+        "Main applications: temperature measurement on piping, tanks and equipment walls"
+      ]
+    }
+  },
+  {
+    "id": "28",
+    "cat": "thermocouple",
+    "catLabel": "SHEATH K-TYPE 3Φ×200L",
+    "title": "SHEATH K-TYPE 3Φ×200L + 캡톤 보상도선 · 오메가 커넥터",
+    "sub": "갈색 캡톤 보상도선 · 옐로 표준 커넥터",
+    "img": "img/p31-sheath-3phi-kapton.jpg",
+    "desc": "3Φ×200L 긴 쉬스에 갈색 캡톤 보상도선과 옐로 오메가 표준 커넥터(둥근 핀)를 구성한 K-TYPE 센서입니다.",
+    "spec": [
+      "소자 / 규격: K-TYPE · 3Φ × 200L",
+      "배선: 갈색 캡톤 보상도선",
+      "커넥터: 옐로 오메가 커넥터 (표준형·둥근 핀)",
+      "주요 적용: 깊은 삽입 계측, 열처리·건조 설비"
+    ],
+    "en": {
+      "catLabel": "SHEATH K-TYPE 3Φ×200L",
+      "title": "SHEATH K-TYPE 3Φ×200L + Kapton Compensating Cable · Omega Connector",
+      "sub": "Brown Kapton compensating cable · yellow standard connector",
+      "desc": "A K-TYPE sensor combining a long 3Φ×200L sheath with a brown Kapton compensating cable and a yellow standard OMEGA connector with round pins.",
+      "spec": [
+        "Element / Size: K-TYPE · 3Φ × 200L",
+        "Wiring: brown Kapton compensating cable",
+        "Connector: yellow OMEGA connector (standard type, round pins)",
+        "Main applications: deep insertion measurement, heat-treatment and drying equipment"
+      ]
+    }
+  }
+];
+
+const EN_TEXT = {
+  "CSTECH · 산업용 온도센서 전문 제조": "CSTECH · Industrial Temperature Sensor Manufacturer",
+  "회사소개": "About",
+  "거래처": "Clients",
+  "제품라인업": "Products",
+  "보유설비": "Equipment",
+  "기술자료": "Technical Data",
+  "제작흐름": "Process",
+  "연락처": "Contact",
+  "전화 문의": "Call Us",
+  "씨에스테크": "CSTECH",
+  "기본을 지키는 정밀 계측,": "Precision Measurement Built on Fundamentals,",
+  "산업용 온도센서": "Industrial Temperature Sensors",
+  "전문 제조": "Manufacturer",
+  "2014년 설립된 씨에스테크(CSTech)는 K·T·B·R·S·N·J·E 열전대와 PT100~10000Ω 측온저항체를 설비 환경에 맞춰 설계·제작합니다.": "Founded in 2014, CSTECH designs and manufactures K, T, B, R, S, N, J and E thermocouples and PT100–10000 Ω RTDs to match each facility's environment.",
+  "제품 28종 보기": "View 28 Products",
+  "온도센서 전문 제조": "Dedicated Temperature Sensor Manufacturer",
+  "열전대 · RTD": "Thermocouple · RTD",
+  "맞춤 설계 · 성적서": "Custom Design · Test Reports",
+  "화성 팔탄면": "Paltan-myeon",
+  "경기도 화성시 소재": "Hwaseong-si, Gyeonggi-do",
+  "인사말 및 경영이념": "Greeting & Management Philosophy",
+  "철저한 품질관리와 기술정신으로 시작과 끝을 책임지는 온도센서 파트너입니다.": "A temperature sensor partner that takes responsibility from start to finish through rigorous quality control and engineering spirit.",
+  "인사말": "Greeting",
+  "2014년 씨에스테크를 설립하여 온도센서 전문업체로서 무한도전의 정신으로 온도센서 분야의 리더가 되기 위하여 노력하고 있습니다.": "CSTECH was founded in 2014. As a dedicated temperature sensor manufacturer, we strive to become a leader in the field with an unwavering spirit of challenge.",
+  "기본을 중시하여 철저한 품질관리를 통해 시작과 끝을 책임지겠다는 마음으로 고객님의 기대에 부응하도록 최선을 다하고 있습니다.": "Valuing the fundamentals, we do our utmost to meet our customers' expectations, taking responsibility from start to finish through rigorous quality control.",
+  "씨에스테크는 최고의 기술정신으로 최고의 제품을 공급하고자 혼신을 다할 것을 약속드립니다.": "CSTECH promises to devote itself entirely to supplying the finest products with the highest engineering spirit.",
+  "CSTECH (씨에스테크)": "CSTECH",
+  "업종: 제조업 · 온도센서 및 계측기기": "Industry: Manufacturing · Temperature Sensors & Instruments",
+  "경영이념": "Management Philosophy",
+  "고객의 요구사항을 적극 반영합니다.": "We actively reflect our customers' requirements.",
+  "품질": "Quality",
+  "품질을 자부합니다.": "We take pride in our quality.",
+  "정밀성": "Precision",
+  "정밀한 제품으로 보답합니다.": "We answer with precision products.",
+  "경영정책": "Management Policy",
+  "경영정책을 확실히 합니다.": "We make our management policy clear.",
+  "씨에스테크 + 온도센서 → Customer (고객 만족)": "CSTECH + Temperature Sensor → Customer Satisfaction",
+  "주 거래처 및 납품실적": "Key Clients & Supply Record",
+  "다양한 산업 현장의 요구 사양에 맞춰 RTD 및 열전대 온도센서를 제작·납품하고 있습니다.": "We manufacture and supply RTD and thermocouple temperature sensors tailored to the requirements of diverse industrial sites.",
+  "㈜효성": "Hyosung Corp.",
+  "RTD 온도센서": "RTD Temperature Sensors",
+  "㈜원익IPS": "Wonik IPS Co., Ltd.",
+  "표면 온도센서": "Surface Temperature Sensors",
+  "㈜SK": "SK",
+  "㈜뉴인텍": "NuIntek Co., Ltd.",
+  "열전대 온도센서": "Thermocouple Temperature Sensors",
+  "이외 다수 업체": "and Many Other Clients",
+  "소각로 R타입, 히터 등 다수 제작·납품": "Type R sensors for incinerators, heater sensors and more — manufactured and supplied",
+  "주요 제품 라인업": "Product Lineup",
+  "제품을 누르면 상세 구조와 주요 적용 설비를 확인할 수 있습니다. 모든 사양은 현장 조건에 맞춰 변경 제작됩니다.": "Tap a product to view its detailed structure and main applications. Every specification is customized to your site conditions.",
+  "전체 (28)": "All (28)",
+  "열전대 (K·T·B) (11)": "Thermocouple (K·T·B) (11)",
+  "PT100 측온저항체 (12)": "PT100 RTD (12)",
+  "헤드·특수형 (5)": "Head & Special Types (5)",
+  "현장 적용 예시": "Field Application Examples",
+  "블로그와 유튜브 쇼츠에서 소개한 현장을 포함해, 센서의 타입·재질·체결 구조에 맞는 실제 산업 공정 적용 예시 12종입니다.": "Twelve field application examples matched to each sensor's type, material and mounting structure, including the sites featured in our blog and YouTube Shorts.",
+  "화학·식품 반응 배관 (후육 플랜지형)": "Chemical & Food Reaction Piping (Heavy-Duty Flange Type)",
+  "방수 알루미늄 단자헤드와 4볼트 스테인리스 플랜지 체결로 배관 내부 온도를 안정적으로 측정합니다.": "A waterproof aluminum terminal head and 4-bolt stainless steel flange mounting provide stable temperature measurement inside the pipe.",
+  "※ 현장 설치 예시 (AI 연출 이미지)": "※ Field installation example (AI-generated illustration)",
+  "사출성형기·압출기 배럴 (M10 스프링형)": "Injection Molding & Extruder Barrel (M10 Spring Type)",
+  "진동과 배선 꺾임이 잦은 히터 블록에 코일 스프링과 SUS 편조 실드선으로 단선을 예방합니다.": "In heater blocks exposed to frequent vibration and cable bending, a coil spring and SUS braided shield cable help prevent wire breakage.",
+  "건조로·열처리 설비 벽면 (Ø6.4 / PT 1/8)": "Dryer & Heat-Treatment Equipment Wall (Ø6.4 / PT 1/8)",
+  "고온 환경에 강한 유리섬유 보상도선과 니플 체결로 설비 벽면에 견고하게 고정됩니다.": "High-temperature-resistant fiberglass compensating cable and a nipple fitting secure the sensor firmly to the equipment wall.",
+  "전자·PCB 표면 온도 계측 (캡톤 보상도선)": "Electronics & PCB Surface Temperature Measurement (Kapton Compensating Cable)",
+  "얇은 폴리이미드(캡톤) 와이어를 측정 표면에 밀착 부착하고 노란색 K타입 커넥터로 즉시 계측합니다.": "A thin polyimide (Kapton) wire is attached directly to the measurement surface and connects instantly through a yellow Type K connector.",
+  "반도체 클린룸 공정 배관 (L자형 90° 엘보형)": "Semiconductor Cleanroom Process Piping (L-Shaped 90° Elbow Type)",
+  "니플로 체결한 뒤 90° 엘보에서 측면으로 배선을 빼내 좁은 클린룸 공간에서도 간섭 없이 설치합니다.": "After mounting with the nipple, the cable exits sideways through the 90° elbow, so it installs without interference even in tight cleanroom spaces.",
+  "산업용 모터·감속기 하우징 (볼트형 육각 나사산)": "Industrial Motor & Gearbox Housing (Hex Bolt Type)",
+  "육각 볼트 머리를 모터 하우징 가공면에 완전히 밀착 체결하고 SUS 편조 실드선으로 진동 환경에서도 배선을 보호합니다.": "The hex bolt head is tightened fully flush against the machined motor housing, and the SUS braided shield cable protects the wiring under vibration.",
+  "이차전지·전자 연구실 온도 시험 챔버 (K-TYPE 미니 커넥터 일체형)": "Battery & Electronics Lab Temperature Test Chamber (K-TYPE Integrated Mini Connector)",
+  "챔버 포트에 쉬스 프로브를 체결하고 노란색 미니 커넥터로 데이터 로거와 바로 연결해 85°C 부근의 시험 온도를 측정합니다.": "The sheath probe screws into the chamber port and connects straight to the data logger through the yellow mini connector to measure test temperatures around 85°C.",
+  "식품·제약 자동 포장 열접착 라인 (사각 블록형)": "Food & Pharma Automatic Packaging Heat-Sealing Line (Square Block Type)",
+  "히팅 플레이트 표면에 사각 블록형 PT100 센서를 밀착시켜 열접착 온도를 직접 측정하고, 단자함에서 3선식 배선을 정리합니다.": "The square block PT100 sensor sits flush on the heated platen to measure the heat-sealing temperature directly, with the 3-wire connection terminated inside the junction box.",
+  "HVAC 칠러 냉각수 배관 (절연 프로브 · SUS 실드선)": "HVAC Chiller Cooling-Water Piping (Insulated Probe · SUS Shield Cable)",
+  "칠러 배관 포트에 절연 프로브를 체결해 4~5°C 냉각수 온도를 측정하고 SUS 편조 실드선으로 단자함까지 연결합니다.": "The insulated probe is fitted into the chiller pipe port to measure 4–5°C cooling water, running through a SUS braided shield cable to the junction box.",
+  "바이오·정밀 분석 장비 온도 블록 (소형 캡슐형)": "Bio & Precision Analytical Equipment Temperature Block (Mini Capsule Type)",
+  "스테인리스 온도 블록에 소형 캡슐 센서를 매립하고 테프론 리드선을 단자대 1·2·3번(레드 1선·화이트 2선)에 연결해 37°C 부근을 측정합니다.": "A mini capsule sensor is embedded in the stainless temperature block, and its Teflon leads land on terminals 1, 2 and 3 (1 red, 2 white) to measure around 37°C.",
+  "세라믹 소성로·유리용해로 (B-TYPE 헤드형)": "Ceramic Kiln & Glass Melting Furnace (B-TYPE Head Type)",
+  "내화 벽돌 포트에 백색 알루미나 세라믹 보호관을 삽입하고 방수 알루미늄 헤드로 1450°C 고온을 측정합니다.": "A white alumina ceramic protection tube is inserted into the refractory brick port, with a waterproof aluminum head measuring temperatures up to 1450°C.",
+  "반응기·열분해 타워 (다점 5포인트)": "Reactor & Pyrolysis Tower (5-Point Multipoint)",
+  "길이가 다른 쉬스 프로브 5가닥을 브래킷으로 정렬해 반응기 깊이별 온도를 한 번에 측정하고, 5채널 계기판에서 동시에 확인합니다.": "Five sheath probes of stepped lengths are aligned on a bracket to measure temperatures at different depths of the reactor at once, read together on a 5-channel indicator.",
+  "보유 설비": "Equipment",
+  "정밀 온도 교정 시스템과 자사 제작 설비를 갖춰 소량 맞춤 제작부터 양산까지 직접 생산·검증합니다.": "With a precision temperature calibration system and our own production equipment, we handle everything in-house from small custom builds to mass production.",
+  "Fluke 정밀 온도 교정 시스템": "Fluke Precision Temperature Calibration System",
+  "교정 온도 소스와 정밀 온도 스캐너를 함께 운영해 제작된 센서의 온도 편차를 확인합니다.": "A calibration temperature source and a precision temperature scanner are operated together to verify the temperature deviation of each sensor we build.",
+  "Field Metrology Well · 온도 교정 소스(300.00°C 설정)": "Field Metrology Well · calibration temperature source (set to 300.00°C)",
+  "Precision Temperature Scanner · 기준 온도 정밀 측정": "Precision Temperature Scanner · precision reference temperature measurement",
+  "교정 현장 표시값 300.04°C / 299.29°C": "Live on-site calibration readings 300.04°C / 299.29°C",
+  "— 교정기와 스캐너의 실시간 모니터링 값": "— Real-time readings from the calibrator and scanner",
+  "레이저 용접기": "Laser Welding Machine",
+  "현미경형 레이저 헤드로 미세 쉬스·리드선·헤드를 정밀 용접합니다.": "A microscope-type laser head performs precision welding of fine sheaths, lead wires and heads.",
+  "TIG 350AT 용접기": "TIG 350AT Welder",
+  "보호관·플랜지·헤드부 등 두께 있는 부위를 용접합니다.": "Welds thicker sections such as protection tubes, flanges and heads.",
+  "MICRO 50A 정밀 TIG 용접기": "MICRO 50A Precision TIG Welder",
+  "소형 센서와 미세 단면·박판 용접에 사용합니다.": "Used for small sensors and fine cross-section or thin-sheet welding.",
+  "HYH-50A 스폿 용접기": "HYH-50A Spot Welder",
+  "리드선·단자·소형 소자 접합에 사용하는 스폿 용접기입니다.": "A spot welder for joining lead wires, terminals and small components.",
+  "유압 프레스": "Hydraulic Press",
+  "단자 압착과 헤드·부품 조립에 사용합니다.": "Used for terminal crimping and head and component assembly.",
+  "건조 오븐 (DRYING OVEN)": "Drying Oven",
+  "200°C급 건조 오븐으로 부품 건조와 경화 공정을 진행합니다.": "A 200°C-class drying oven used for component drying and curing.",
+  "샌드 블라스트": "Sand Blaster",
+  "쉬스·부품의 표면 전처리와 스케일 제거에 사용합니다.": "Used for surface preparation of sheaths and parts and for scale removal.",
+  "절단기": "Cutting Machine",
+  "보호관·봉재·튜브를 원하는 길이로 절단합니다.": "Cuts protection tubes, rods and tubes to the required length.",
+  "자동 와이어 절단기": "Automatic Wire Cutting Machine",
+  "보상도선·리드선·튜브를 지정 길이로 정밀 자동 절단합니다.": "Automatically cuts compensating cables, lead wires and tubes to specified lengths with precision.",
+  "정밀 동벨트 압착기": "Precision Copper Belt Crimper",
+  "센서 리드선과 단자 접속부를 균일하고 견고하게 압착합니다.": "Crimps sensor lead wires and terminal connections uniformly and firmly.",
+  "기타 취급 품목 · 액세서리": "Other Items · Accessories",
+  "온도센서와 함께 사용하는 보상도선 2종과 각종 T/C 커넥터 5종, 총 7종의 액세서리를 공급합니다.": "We supply 7 accessories in total: 2 compensating cables and 5 types of T/C connectors, including HAMITHERM and OMEGA.",
+  "보상도선 · Glass 타입": "Compensating Cable · Glass Type",
+  "고온 환경용 유리섬유 보상도선입니다.": "Fiberglass compensating cable for high-temperature environments.",
+  "타입·굵기·길이 맞춤 공급": "Custom supply by type, gauge and length",
+  "보상도선 · 테프론 타입": "Compensating Cable · Teflon Type",
+  "내화학·내열 테프론(PFA/FEP) 피복 보상도선입니다.": "Teflon (PFA/FEP) insulated compensating cable with chemical and heat resistance.",
+  "T / K 타입 등 타입별 공급": "Available by type, including T / K",
+  "각종 T/C 커넥터": "T/C Connectors",
+  "열전대 타입별 표준·미니 커넥터를 공급합니다.": "Standard and mini connectors for every thermocouple type.",
+  "K · J · T · E · N · R · S · B 규격": "Types K · J · T · E · N · R · S · B",
+  "표준 / 미니 커넥터": "Standard / Mini connectors",
+  "타입별 색상 규격에 맞춰 납품": "Supplied to each type's color code standard",
+  "커넥터 · HAMITHERM K-TYPE 미니 (수·암)": "Connector · HAMITHERM K-TYPE Mini (Male · Female)",
+  "소형 K-TYPE 열전대용 플랫 블레이드 미니 커넥터 수·암 세트입니다.": "A mini male/female connector set with flat blade pins for compact Type K thermocouples.",
+  "K-TYPE (노란색) · 미니 사이즈": "Type K (yellow) · mini size",
+  "수(Male) + 암(Female) 1조": "Male + Female, 1 set",
+  "평판(블레이드) 핀 · 나사 고정식": "Flat (blade) pins · screw-fixed",
+  "커넥터 · HAMITHERM T-TYPE 미니 (수·암)": "Connector · HAMITHERM T-TYPE Mini (Male · Female)",
+  "소형 T-TYPE 열전대용 플랫 블레이드 미니 커넥터 수·암 세트입니다.": "A mini male/female connector set with flat blade pins for compact Type T thermocouples.",
+  "T-TYPE (파란색) · 미니 사이즈": "Type T (blue) · mini size",
+  "커넥터 · HAMITHERM K-TYPE 표준 (수·암)": "Connector · HAMITHERM K-TYPE Standard (Male · Female)",
+  "일반형 K-TYPE 열전대용 원형 핀 표준 커넥터 수·암 세트입니다.": "A standard male/female connector set with round pins for general Type K thermocouples.",
+  "K-TYPE (노란색) · 표준 사이즈": "Type K (yellow) · standard size",
+  "원형 핀 · 나사 고정식": "Round pins · screw-fixed",
+  "커넥터 · OMEGA 3핀 RTD (수·암)": "Connector · OMEGA 3-Pin RTD (Male · Female)",
+  "RTD 3선식에 쓰는 OMEGA 3핀 커넥터 수·암 세트입니다.": "An OMEGA 3-pin male/female connector set for 3-wire RTDs.",
+  "RTD 3선식 · 3핀": "3-wire RTD · 3 pins",
+  "OMEGA 표준품 (MADE IN U.S.A.)": "OMEGA standard (Made in U.S.A.)",
+  "HAMITHERM K-TYPE 미니 커넥터 수·암 세트": "HAMITHERM K-TYPE mini connector male/female set",
+  "HAMITHERM T-TYPE 미니 커넥터 수·암 세트": "HAMITHERM T-TYPE mini connector male/female set",
+  "HAMITHERM K-TYPE 표준 커넥터 수·암 세트": "HAMITHERM K-TYPE standard connector male/female set",
+  "OMEGA 3핀 RTD 커넥터 수·암 세트": "OMEGA 3-pin RTD connector male/female set",
+  "열전대 · 보상도선 타입별 색상 구분 (참고용 · 국제 규격별로 상이)": "Thermocouple & Compensating Cable Color Codes by Type (for reference · varies by international standard)",
+  "K 노랑": "K Yellow",
+  "N 주황": "N Orange",
+  "J 검정": "J Black",
+  "T 파랑": "T Blue",
+  "E 보라": "E Violet",
+  "R · S 초록": "R · S Green",
+  "B 회색": "B Gray",
+  "기술 자료": "Technical Data",
+  "열전대(ThermoCouple) 종류·허용 오차 및 RTD(PT100~10000Ω) 소자 기본 사양입니다.": "Thermocouple types and tolerances, and basic specifications of RTD (PT100–10000 Ω) elements.",
+  "열전대 종류·특징": "Thermocouple Types & Features",
+  "열전대 온도·허용오차": "Temperature & Tolerance",
+  "박막 RTD · 쉬스 재질": "Thin-Film RTD · Sheath Materials",
+  "종류": "Type",
+  "구성성분 (+) / (-)": "Composition (+) / (-)",
+  "주요 특징": "Key Features",
+  "내열성과 기계적 강도가 R 열전대보다 우수하며 내열온도 1800°C까지 사용 가능합니다.": "Better heat resistance and mechanical strength than Type R thermocouples; usable up to 1800°C.",
+  "정밀도·열저항·안정성이 뛰어나며 산화 환경에 적합합니다(환원성·금속성 증기 환경 불가).": "Excellent accuracy, thermal stability and long-term reliability; suitable for oxidizing atmospheres (not for reducing or metallic vapor environments).",
+  "Pt/Rh 합금(+)과 Pt 100%(-) 조합으로, 기본 특성은 R 타입과 동일합니다.": "Platinum-rhodium alloy (+) with 100% pure platinum (-); basic characteristics are the same as Type R.",
+  "니크로실(+)/나이실(-). K 타입의 개량형으로 규소(Si) 함량을 높여 내열성이 우수합니다.": "Nicrosil (+) / Nisil (-). An improved version of Type K with higher silicon (Si) content for superior heat resistance.",
+  "가장 널리 쓰이는 공업용 열전대. 산화·환원 환경에 강하나 일산화탄소 환경에는 부적합합니다.": "The most widely used industrial thermocouple. Resistant to oxidizing and reducing environments, but unsuitable for carbon monoxide atmospheres.",
+  "환원성·수소·탄소 환경에 강하고 경제적이며 중간 온도 영역에 주로 사용됩니다(산화 환경 주의).": "Resistant to reducing, hydrogen and carbon atmospheres; economical and mainly used in the medium temperature range (caution in oxidizing environments).",
+  "300°C 이하에서 고정밀도를 보이며 -200°C ~ -100°C 저온 환경에 적합합니다.": "High accuracy below 300°C; well suited to low-temperature environments from -200°C to -100°C.",
+  "K타입 양극(+)과 J타입 음극(-) 조합. 표면 온도 계측 및 산화 환경에 적합합니다.": "Type K positive (+) combined with Type J negative (-). Suitable for surface temperature measurement and oxidizing environments.",
+  "열전대 공통 장점: 제작이 간단하고 최대 1500°C 이상 넓은 온도 범위를 측정할 수 있으며 내구성·경제성·형태 변형이 우수합니다.": "Common advantages of thermocouples: simple to make, able to measure a wide temperature range up to 1500°C and beyond, with excellent durability, economy and flexibility of form.",
+  "최대 연속 사용온도": "Max. Continuous Operating Temp.",
+  "최대 사용온도": "Max. Operating Temp.",
+  "허용 오차 (Class-1 / Class-2)": "Tolerance (Class 1 / Class 2)",
+  "800~1600°C: ±0.6°C / ±0.5°C (800°C 이상 ±0.1%)": "800–1600°C: ±0.6°C / ±0.5°C (±0.1% at 800°C and above)",
+  "※ 실제 사용 가능 온도 및 허용 오차는 보호관 재질·선경·설치 환경에 따라 달라질 수 있습니다.": "※ Actual usable temperature and tolerance may vary depending on protection tube material, wire diameter and installation environment.",
+  "PT 소자 제조사": "PT Element Manufacturer",
+  "스위스 IST": "IST, Switzerland",
+  "대응 품목": "Element Range",
+  "적용 규격": "Standard",
+  "온도 범위": "Temperature Range",
+  "항목": "Item",
+  "사양 (PT100Ω 기준)": "Specification (PT100Ω reference)",
+  "온도계수 (TCR)": "Temperature Coefficient (TCR)",
+  "크기 / 저항값": "Dimensions / Resistance",
+  "5.0 × 2.0 × 1.3 mm (L×W×H) · 0°C 기준 100Ω": "5.0 × 2.0 × 1.3 mm (L×W×H) · 100Ω at 0°C",
+  "자기발열 (at 0°C)": "Self-Heating (at 0°C)",
+  "물(0m/s) △Tw = 1.3 mK · 공기(0m/s) △Tw = 14 mK": "Water (0 m/s) △Tw = 1.3 mK · Air (0 m/s) △Tw = 14 mK",
+  "반응시간": "Response Time",
+  "물(0.4m/s): T0.5=0.25s / T0.63=0.3s / T0.9=0.75s": "Water (0.4 m/s): T0.5=0.25 s / T0.63=0.3 s / T0.9=0.75 s",
+  "공기(1m/s): T0.5=6s / T0.63=8.5s / T0.9=18s": "Air (1 m/s): T0.5=6 s / T0.63=8.5 s / T0.9=18 s",
+  "측정전류 / 리드선": "Measuring Current / Lead Wire",
+  "1mA · 백금코팅 니켈 와이어 (Ø0.2mm, 길이 10mm)": "1 mA · platinum-coated nickel wire (Ø0.2 mm, length 10 mm)",
+  "장기 안정성": "Long-Term Stability",
+  "최대 드리프트: 600°C 1000시간 경과 시 0.03% 미만": "Max. drift: less than 0.03% after 1,000 hours at 600°C",
+  "허용오차 등급": "Tolerance Class",
+  "짧은 응답시간, 소형 사이즈, 뛰어난 장기 안정성, 진동·온도충격 저항성 및 낮은 자가발열 비율을 제공합니다.": "Short response time, compact size, excellent long-term stability, resistance to vibration and thermal shock, and low self-heating.",
+  "일반용 · 6W": "Standard · 6W",
+  "고온용 · 8W": "High-Temp · 8W",
+  "초고온용 · 10W": "Ultra-High-Temp · 10W",
+  "0.03% 미만": "Less than 0.03%",
+  "내용": "Details",
+  "박막형 RTD 특징": "Thin-Film RTD Features",
+  "반응 속도가 빠르고 크기가 작으며 장기간 안정적입니다. 진동과 온도충격에 강하고 자가발열이 낮아 정보처리가 쉽습니다.": "Fast response, compact size and long-term stability. Resistant to vibration and thermal shock, with low self-heating for easy signal processing.",
+  "허용 전류": "Permissible Current",
+  "안정성": "Stability",
+  "6W(-200 ~ +600°C) 제품을 600°C에서 1,000시간 경과 후 저항값 변화 0.03% 미만": "For 6W (-200 to +600°C) products, resistance change is less than 0.03% after 1,000 hours at 600°C",
+  "사용 온도": "Operating Temperature",
+  "일반용 6W : -200 ~ +600°C": "Standard 6W : -200 ~ +600°C",
+  "고온용 8W : -200 ~ +850°C": "High-Temp 8W : -200 ~ +850°C",
+  "초고온용 10W : -70 ~ +1000°C": "Ultra-High-Temp 10W : -70 ~ +1000°C",
+  "쉬스(보호관) 재질별 연속 사용 가능 온도": "Max. Continuous Operating Temperature by Sheath (Protection Tube) Material",
+  "재질": "Material",
+  "연속 사용 가능 온도": "Max. Continuous Operating Temp.",
+  "※ 실제 사용 온도는 보호관 직경·두께·설치 환경에 따라 달라질 수 있습니다.": "※ Actual operating temperature may vary depending on protection tube diameter, wall thickness and installation environment.",
+  "온도센서 제작 흐름도": "Temperature Sensor Production Process",
+  "의뢰부터 샘플 검증, 제품 양산까지 체계적인 6단계로 진행합니다.": "A systematic six-step process from request and sample validation to mass production.",
+  "센서 제작": "Sensor Build",
+  "의뢰 착수": "Request Intake",
+  "도면, 사진, 수량 및 사용 환경을 접수합니다.": "We receive drawings, photos, quantities and operating conditions.",
+  "고객 요구사항": "Customer Requirements",
+  "분석": "Analysis",
+  "온도 대역·보호관·체결 조건을 검토합니다.": "We review the temperature range, protection tube and mounting conditions.",
+  "맞춤 방향": "Custom Approach",
+  "제안": "Proposal",
+  "설비에 최적화된 소자·구조·재질을 제안합니다.": "We propose the element, structure and materials optimized for your equipment.",
+  "제작": "Production",
+  "사양에 맞춘 샘플 센서를 제작합니다.": "We build sample sensors to your specifications.",
+  "Sample 확인·": "Sample Review &",
+  "수정 반영": "Revisions Applied",
+  "현장 적용 테스트 후 수정사항을 반영합니다.": "After on-site testing, we incorporate any revisions.",
+  "제품": "Mass",
+  "양산": "Production",
+  "최종 확정 사양으로 안정적인 양산 납품을 진행합니다.": "We deliver stable mass production to the final approved specifications.",
+  "✓ 업체 요구 시 제품 성적서 발행 가능 (Sample 확인 및 양산 단계)": "✓ Product test reports available on request (sample review and mass production stages)",
+  "견적·도면 제작 문의 사양 체크리스트": "Specification Checklist for Quotations & Custom Drawings",
+  "Class A / Class B / 기타 등급": "Class A / Class B / other grades",
+  "SUS304 / SUS316 / Inconel / 기타": "SUS304 / SUS316 / Inconel / other",
+  "Single / Double / Triple / 기타": "Single / Double / Triple / other",
+  "Ground / Unground / Exposed / 기타": "Ground / Unground / Exposed / other",
+  "L1~L4, Leadwire 길이, 곡률 R1 (mm)": "L1–L4, lead wire length, bend radius R1 (mm)",
+  "Teflon Lining / Coating / PVC / 기타": "Teflon Lining / Coating / PVC / other",
+  "문의 및 회사 정보": "Contact & Company Information",
+  "산업용 온도센서 신규 제작, 대체품 검토, 소량·양산 견적 모두 편하게 문의해 주세요.": "Please contact us for new industrial temperature sensor builds, replacement sensor reviews, or quotations for small-batch and mass production.",
+  "상호": "Company",
+  "설립": "Founded",
+  "2014년": "2014",
+  "업종": "Industry",
+  "제조업 (온도센서 및 계측기기)": "Manufacturing (Temperature Sensors & Instruments)",
+  "주소": "Address",
+  "경기도 화성시 팔탄면": "Paltan-myeon, Hwaseong-si, Gyeonggi-do, Republic of Korea",
+  "네이버 블로그": "Naver Blog",
+  "상세 제품 소개": "Detailed product features",
+  "유튜브 채널 CS테크": "YouTube Channel CS Tech",
+  "현장 적용 쇼츠": "Field application shorts",
+  "빠른 제작·견적 상담": "Fast Production & Quotation Consultation",
+  "사용 중인 센서 사진 한 장이나 간단한 치수만 보내 주셔도 확인 후 안내해 드립니다. (이메일: cstcky@gmail.com)": "Send us one photo of the sensor you use or a few basic dimensions, and we will review it and get back to you. (E-mail: cstcky@gmail.com)",
+  "전화 바로 연결 · 031-366-2410": "Call directly · +82-31-366-2410",
+  "© CSTECH (씨에스테크) · 경기도 화성시 팔탄면 · TEL 031-366-2410 · FAX 031-366-2417 · cstcky@gmail.com": "© CSTECH · Paltan-myeon, Hwaseong-si, Gyeonggi-do, Republic of Korea · TEL +82-31-366-2410 · FAX +82-31-366-2417 · cstcky@gmail.com",
+  "닫기": "Close",
+  "031-366-2410": "+82-31-366-2410",
+  "씨에스테크 CSTech 로고": "CSTECH logo",
+  "주요 메뉴": "Main menu",
+  "제품 분류": "Product categories",
+  "기술 자료 구분": "Technical data categories",
+  "화학 식품 반응 배관 후육 플랜지 4볼트 체결 예시": "Example: heavy-duty flange, 4-bolt mounting on chemical and food reaction piping",
+  "사출성형기 배럴 히터 블록 M10 스프링 나사산 센서 설치 예시": "Example: sensor with M10 spring thread installed on an injection molding machine barrel heater block",
+  "건조로 열처리 설비 벽면 설치 예시": "Example: installation on a dryer / heat-treatment equipment wall",
+  "전자 PCB 표면 온도 계측 설치 예시": "Example: surface temperature measurement on an electronic PCB",
+  "반도체 클린룸 공정 배관에 L자형 90도 엘보 니플 쉬스 온도센서를 체결한 현장 설치 예시": "Example: L-shaped 90-degree elbow nipple sheath temperature sensor mounted on semiconductor cleanroom process piping",
+  "산업용 모터 하우징에 볼트형 육각 나사산 미니 온도센서를 렌치로 밀착 체결한 현장 설치 예시": "Example: hex bolt type mini temperature sensor tightened flush onto an industrial motor housing with a wrench",
+  "이차전지·전자 연구실 온도 시험 챔버 포트에 K-TYPE 노란색 미니 커넥터 일체형 쉬스 온도센서를 직결한 현장 설치 예시": "Example: K-TYPE yellow mini connector sheath temperature sensor connected directly to a battery and electronics lab temperature test chamber port",
+  "식품·제약 자동 포장 열접착 라인 히팅 플레이트에 PT100 3선식 사각 블록형 표면 부착 온도센서를 설치한 현장 설치 예시": "Example: PT100 3-wire square block surface-mount temperature sensor installed on the heated platen of a food and pharma packaging line",
+  "HVAC 칠러 냉각수 배관에 PT100 3선식 절연 프로브 온도센서를 설치한 현장 설치 예시": "Example: PT100 3-wire insulated probe temperature sensor installed on HVAC chiller cooling-water piping",
+  "바이오·정밀 분석 장비 스테인리스 온도 블록에 PT100 3선식 소형 캡슐형 테프론 와이어 온도센서를 설치한 현장 설치 예시": "Example: PT100 3-wire mini capsule Teflon-wire temperature sensor installed in a stainless temperature block of bio and precision analytical equipment",
+  "세라믹 소성로 내화 벽돌 포트에 B-TYPE 세라믹 보호관 고온용 헤드형 열전대를 설치한 현장 설치 예시": "Example: B-TYPE high-temperature ceramic protection tube head-type thermocouple installed in a refractory brick port of a ceramic kiln",
+  "반응기·열분해 타워에 K-TYPE 다점(멀티 포인트) 쉬스 온도센서 5가닥을 설치한 현장 설치 예시": "Example: K-TYPE 5-point multipoint sheath temperature sensor installed on a reactor and pyrolysis tower",
+  "Fluke 9144 온도 교정기와 Fluke 1586A Super-DAQ 정밀 온도 스캐너": "Fluke 9144 temperature calibrator and Fluke 1586A Super-DAQ precision temperature scanner",
+  "CSTECH 레이저 용접기": "CSTECH laser welding machine",
+  "건조 오븐 DRYING OVEN": "Drying Oven",
+  "자동 와이어 절단기 (High Power Mic-PC Cutting Machine)": "Automatic Wire Cutting Machine (High Power Mic-PC Cutting Machine)",
+  "유리섬유 보상도선 Glass 타입": "Fiberglass Compensating Cable · Glass Type",
+  "테프론 보상도선 Teflon 타입": "Teflon Compensating Cable · Teflon Type",
+  "031-366-2417": "+82-31-366-2417"
+};
+
+const LANG_KEY = "cstech_lang";
+const DOC_TITLE = {
+  ko: "씨에스테크 (CSTech) · 산업용 온도센서",
+  en: "CSTECH · Industrial Temperature Sensor Manufacturer"
+};
+const HERO_LANG_LABEL = { ko: "View in English", en: "한국어 보기" };
+
+const grid = document.getElementById("prodGrid");
+const tabs = document.querySelectorAll(".tab[data-filter]");
+const techTabs = document.querySelectorAll(".tab[data-tech]");
+const modalBg = document.getElementById("modalBg");
+const modalImg = document.getElementById("modalImg");
+const modalCat = document.getElementById("modalCat");
+const modalTitle = document.getElementById("modalTitle");
+const modalDesc = document.getElementById("modalDesc");
+const modalSpec = document.getElementById("modalSpec");
+const modalClose = document.getElementById("modalClose");
+const heroLangBtn = document.getElementById("heroLang");
+const langBtns = document.querySelectorAll(".lang-btn[data-lang]");
+
+let currentLang = "ko";
+let activeFilter = "all";
+let openProductId = null;
+const textNodes = [];
+const attrItems = [];
+
+function normText(s) { return s.replace(/\s+/g, " ").trim(); }
+
+function collectStaticText() {
+  const skipSel = "script, style, [data-i18n-skip], #prodGrid";
+  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+    acceptNode(node) {
+      const parent = node.parentElement;
+      if (!parent) return NodeFilter.FILTER_REJECT;
+      if (parent.closest(skipSel)) return NodeFilter.FILTER_REJECT;
+      if (!node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+      return NodeFilter.FILTER_ACCEPT;
+    }
+  });
+  let n;
+  while ((n = walker.nextNode())) {
+    textNodes.push({ node: n, original: n.nodeValue, key: normText(n.nodeValue) });
+  }
+  document.querySelectorAll("[alt], [aria-label]").forEach(el => {
+    if (el.closest(skipSel)) return;
+    ["alt", "aria-label"].forEach(attr => {
+      if (!el.hasAttribute(attr)) return;
+      const v = el.getAttribute(attr);
+      if (!v || !v.trim()) return;
+      attrItems.push({ el, attr, original: v, key: v.trim() });
+    });
+  });
+}
+
+function applyStaticText(lang) {
+  textNodes.forEach(item => {
+    if (lang === "en") {
+      const en = EN_TEXT[item.key];
+      if (en !== undefined) {
+        const lead = item.original.match(/^\s*/)[0];
+        const trail = item.original.match(/\s*$/)[0];
+        item.node.nodeValue = lead + en + trail;
+      }
+    } else {
+      item.node.nodeValue = item.original;
+    }
+  });
+  attrItems.forEach(item => {
+    if (lang === "en") {
+      const en = EN_TEXT[item.key];
+      if (en !== undefined) item.el.setAttribute(item.attr, en);
+    } else {
+      item.el.setAttribute(item.attr, item.original);
+    }
+  });
+}
+
+function productData(p) {
+  return currentLang === "en" && p.en ? Object.assign({}, p, p.en) : p;
+}
+
+function applyFilter() {
+  grid.querySelectorAll(".prod-card").forEach(card => {
+    card.classList.toggle("hidden", activeFilter !== "all" && card.dataset.cat !== activeFilter);
+  });
+}
+
+function renderProducts() {
+  grid.innerHTML = PRODUCTS.map(p => {
+    const d = productData(p);
+    return `
+    <button class="prod-card" type="button" data-cat="${p.cat}" data-id="${p.id}">
+      <img class="prod-img" src="${p.img}" alt="${d.title}" loading="lazy">
+      <div class="prod-body">
+        <span class="prod-cat">${d.catLabel}</span>
+        <div class="prod-title">${d.title}</div>
+        <div class="prod-sub">${d.sub}</div>
+      </div>
+    </button>
+  `;
+  }).join("");
+  applyFilter();
+  grid.querySelectorAll(".prod-card").forEach(card => {
+    card.addEventListener("click", () => openProduct(card.dataset.id));
+  });
+}
+
+function openProduct(id) {
+  const p = PRODUCTS.find(x => x.id === id);
+  if (!p) return;
+  const d = productData(p);
+  openProductId = id;
+  modalImg.src = p.img;
+  modalImg.alt = d.title;
+  modalCat.textContent = d.catLabel;
+  modalTitle.textContent = d.title;
+  modalDesc.textContent = d.desc;
+  modalSpec.innerHTML = d.spec.map(s => `<div>· ${s}</div>`).join("");
+  modalBg.classList.add("open");
+}
+
+function closeModal() {
+  openProductId = null;
+  modalBg.classList.remove("open");
+}
+
+function updateChrome(lang) {
+  document.documentElement.lang = lang;
+  document.title = DOC_TITLE[lang];
+  document.documentElement.classList.toggle("lang-en", lang === "en");
+  langBtns.forEach(btn => btn.setAttribute("aria-pressed", String(btn.dataset.lang === lang)));
+  if (heroLangBtn) heroLangBtn.textContent = HERO_LANG_LABEL[lang];
+  document.querySelectorAll('a[href^="tel:"]').forEach(a => {
+    a.setAttribute("href", lang === "en" ? "tel:+82313662410" : "tel:031-366-2410");
+  });
+}
+
+function applyLang() {
+  applyStaticText(currentLang);
+  updateChrome(currentLang);
+  renderProducts();
+  if (openProductId) openProduct(openProductId);
+}
+
+function setLang(lang, persist) {
+  currentLang = lang === "en" ? "en" : "ko";
+  if (persist) {
+    try { sessionStorage.setItem(LANG_KEY, currentLang); } catch (e) {}
+  }
+  applyLang();
+}
+
+function initialLang() {
+  try {
+    const q = new URLSearchParams(window.location.search).get("lang");
+    if (q === "en" || q === "ko") return q;
+    const s = sessionStorage.getItem(LANG_KEY);
+    if (s === "en" || s === "ko") return s;
+  } catch (e) {}
+  return "ko";
+}
+
+tabs.forEach(tab => {
+  tab.addEventListener("click", () => {
+    tabs.forEach(t => t.classList.remove("active"));
+    tab.classList.add("active");
+    activeFilter = tab.dataset.filter;
+    applyFilter();
+  });
+});
+
+techTabs.forEach(tab => {
+  tab.addEventListener("click", () => {
+    techTabs.forEach(t => t.classList.remove("active"));
+    tab.classList.add("active");
+    document.querySelectorAll(".tech-panel").forEach(p => {
+      p.classList.toggle("active", p.id === "panel-" + tab.dataset.tech);
+    });
+  });
+});
+
+modalClose.addEventListener("click", closeModal);
+modalBg.addEventListener("click", (e) => {
+  if (e.target === modalBg) closeModal();
+});
+langBtns.forEach(btn => btn.addEventListener("click", () => setLang(btn.dataset.lang, true)));
+if (heroLangBtn) heroLangBtn.addEventListener("click", () => setLang(currentLang === "en" ? "ko" : "en", true));
+
+collectStaticText();
+currentLang = initialLang();
+applyLang();
+</script>
+</body>
+</html>
