@@ -1194,8 +1194,8 @@
       <div class="tabs-wrap">
         <div class="tabs" role="tablist" aria-label="제품 분류">
           <button class="tab active" data-filter="all" type="button">전체 (35)</button>
-          <button class="tab" data-filter="thermocouple" type="button">열전대 (K·T·B) (12)</button>
-          <button class="tab" data-filter="rtd" type="button">PT100 측온저항체 (17)</button>
+          <button class="tab" data-filter="thermocouple" type="button">열전대 (K·T·B) (13)</button>
+          <button class="tab" data-filter="rtd" type="button">PT100 측온저항체 (16)</button>
           <button class="tab" data-filter="head" type="button">헤드·특수형 (6)</button>
         </div>
       </div>
@@ -1209,7 +1209,7 @@
     <div class="wrap">
       <div class="sec-head">
         <h2>현장 적용 예시</h2>
-        <p>블로그와 유튜브 쇼츠에서 소개한 현장을 포함해, 센서의 타입·재질·체결 구조에 맞는 실제 산업 공정 적용 예시 15종입니다.</p>
+        <p>블로그와 유튜브 쇼츠에서 소개한 현장을 포함해, 센서의 타입·재질·체결 구조에 맞는 실제 산업 공정 적용 예시 16종입니다.</p>
       </div>
       <div class="field-grid">
         <article class="field-card field-card--wide">
@@ -1329,6 +1329,14 @@
           <div class="field-body">
             <strong>열처리 전기로·고온 오븐 (RTD PT100Ω 나사산형)</strong>
             <p>고온용 세라믹 PT100Ω 소자를 적용한 나사산 온도센서를 오븐 안쪽 상단 구석에 배치해 작업 공간을 확보하고, 3선식(레드1·화이트2) 결선으로 480.2°C 고온을 측정합니다.</p>
+            <span class="ai-note">※ 현장 설치 예시 (AI 연출 이미지)</span>
+          </div>
+        </article>
+        <article class="field-card">
+          <img src="img/field-ktype-extruder-185c.jpg" alt="플라스틱 사출·압출기 배럴 히터 존 벽면에 K-TYPE SUS 편조 실드선 쉬스 온도센서 앞단을 삽입하고 적·청 Y단자로 컨트롤러에 연결해 185.2°C를 측정하는 현장 설치 예시" style="object-position: 50% 58%" loading="lazy">
+          <div class="field-body">
+            <strong>사출·압출기 배럴 히터 존 (K-TYPE SUS 편조 실드선형)</strong>
+            <p>인버터 모터와 밴드 히터 노이즈가 많은 배럴 벽면 포트에 앞단 감온부를 삽입하고, SUS 편조 실드선과 적·청 Y단자 결선으로 185.2°C 온도를 안정적으로 측정합니다.</p>
             <span class="ai-note">※ 현장 설치 예시 (AI 연출 이미지)</span>
           </div>
         </article>
@@ -2123,26 +2131,26 @@ const PRODUCTS = [
   },
   {
     "id": "15",
-    "cat": "rtd",
-    "catLabel": "RTD 실리콘 케이블",
-    "title": "RTD(PT100) 실리콘 케이블형 프로브",
-    "sub": "브레이드 실드 리드 · 적·청 페룰 단자",
+    "cat": "thermocouple",
+    "catLabel": "K-TYPE · SUS 편조 실드선",
+    "title": "K-TYPE SUS 편조 실드선 쉬스 온도센서",
+    "sub": "무나사 2단 슬리브 · 적·청 Y단자",
     "img": "img/p15-rtd-braid.jpg",
-    "desc": "스테인리스 쉬스 프로브에 편조 실드 리드선을 연결해 노이즈와 외부 충격으로부터 배선을 보호하는 RTD 센서입니다.",
+    "desc": "스테인리스 쉬스 프로브에 SUS 편조 실드선을 연결해 모터·히터 노이즈와 외부 충격으로부터 배선을 보호하는 K-TYPE 열전대 센서입니다.",
     "spec": [
-      "소자: RTD · PT100 (PT500 / PT1000 맞춤)",
-      "리드선: 브레이드 실드 케이블 · 적·청 색상 페룰 단자",
-      "주요 적용: 반응기, 항온 장치, 분석 장비, 자동화 설비"
+      "소자: K-TYPE 열전대 (적색 + / 청색 −)",
+      "리드선: SUS 편조 실드 케이블 · 적·청 Y단자",
+      "주요 적용: 사출·압출기 배럴, 히터 존, 자동화 설비"
     ],
     "en": {
-      "catLabel": "RTD Silicone Cable",
-      "title": "RTD (PT100) Silicone Cable Probe",
-      "sub": "Braided shield lead · Red/blue ferrule terminals",
-      "desc": "An RTD sensor with a braided shielded lead wire on a stainless steel sheath probe, protecting the wiring from noise and external impact.",
+      "catLabel": "Type K · SUS Braided Shield",
+      "title": "Type K SUS Braided Shield Sheath Thermocouple",
+      "sub": "Threadless 2-step sleeve · Red/blue Y terminals",
+      "desc": "A Type K thermocouple sensor with a SUS braided shield lead wire on a stainless steel sheath probe, protecting wiring from motor/heater noise and external impact.",
       "spec": [
-        "Element: RTD · PT100 (PT500 / PT1000 available)",
-        "Lead wire: braided shield cable · red/blue ferrule terminals",
-        "Main applications: reactors, constant-temperature units, analytical instruments, automation equipment"
+        "Element: Type K Thermocouple (Red + / Blue −)",
+        "Lead wire: SUS braided shield cable · red/blue Y fork terminals",
+        "Main applications: injection/extrusion barrels, heater zones, automation equipment"
       ]
     }
   },
@@ -2827,11 +2835,11 @@ const EN_TEXT = {
   "주요 제품 라인업": "Product Lineup",
   "제품을 누르면 상세 구조와 주요 적용 설비를 확인할 수 있습니다. 모든 사양은 현장 조건에 맞춰 변경 제작됩니다.": "Tap a product to view its detailed structure and main applications. Every specification is customized to your site conditions.",
   "전체 (35)": "All (35)",
-  "열전대 (K·T·B) (12)": "Thermocouple (K·T·B) (12)",
-  "PT100 측온저항체 (17)": "PT100 RTD (17)",
+  "열전대 (K·T·B) (13)": "Thermocouple (K·T·B) (13)",
+  "PT100 측온저항체 (16)": "PT100 RTD (16)",
   "헤드·특수형 (6)": "Head & Special Types (6)",
   "현장 적용 예시": "Field Application Examples",
-  "블로그와 유튜브 쇼츠에서 소개한 현장을 포함해, 센서의 타입·재질·체결 구조에 맞는 실제 산업 공정 적용 예시 15종입니다.": "Fifteen field application examples matched to each sensor's type, material and mounting structure, including the sites featured in our blog and YouTube Shorts.",
+  "블로그와 유튜브 쇼츠에서 소개한 현장을 포함해, 센서의 타입·재질·체결 구조에 맞는 실제 산업 공정 적용 예시 16종입니다.": "Sixteen field application examples matched to each sensor's type, material and mounting structure, including the sites featured in our blog and YouTube Shorts.",
   "화학·식품 반응 배관 (후육 플랜지형)": "Chemical & Food Reaction Piping (Heavy-Duty Flange Type)",
   "방수 알루미늄 단자헤드와 4볼트 스테인리스 플랜지 체결로 배관 내부 온도를 안정적으로 측정합니다.": "A waterproof aluminum terminal head and 4-bolt stainless steel flange mounting provide stable temperature measurement inside the pipe.",
   "※ 현장 설치 예시 (AI 연출 이미지)": "※ Field installation example (AI-generated illustration)",
